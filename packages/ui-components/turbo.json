@@ -1,0 +1,18 @@
+{
+    "extends": ["//"],
+    "tags": ["layer:components"],
+    "tasks": {
+        "typecheck": {
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/packages/ui-react/src/**"
+            ]
+        },
+        "test": {
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/packages/ui-react/src/**"
+            ]
+        }
+    }
+}

@@ -1,0 +1,407 @@
+{
+    "root": "n1",
+    "nodes": {
+        "n1": {
+            "id": "n1",
+            "type": "Container",
+            "props": {
+                "size": "desktop"
+            },
+            "children": ["a1"]
+        },
+        "a1": {
+            "id": "a1",
+            "type": "Stack",
+            "props": {
+                "gap": "lg",
+                "direction": "column",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a2", "a8", "a9", "a18", "a24", "a30", "a33", "a36"]
+        },
+        "a2": {
+            "id": "a2",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "md",
+                "align": "center",
+                "justify": "start"
+            },
+            "children": ["a3", "a4", "a7"]
+        },
+        "a3": {
+            "id": "a3",
+            "type": "Avatar",
+            "props": {
+                "name": "Riya Sen",
+                "size": "lg"
+            },
+            "children": []
+        },
+        "a4": {
+            "id": "a4",
+            "type": "Stack",
+            "props": {
+                "gap": "sm",
+                "direction": "column",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a5", "a6"]
+        },
+        "a5": {
+            "id": "a5",
+            "type": "Text",
+            "props": {
+                "text": "Riya Sen",
+                "as": "h1",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a6": {
+            "id": "a6",
+            "type": "Text",
+            "props": {
+                "text": "riya@example.com",
+                "variant": "small",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a7": {
+            "id": "a7",
+            "type": "Badge",
+            "props": {
+                "label": "Pro",
+                "variant": "primary"
+            },
+            "children": []
+        },
+        "a8": {
+            "id": "a8",
+            "type": "Separator",
+            "props": {
+                "orientation": "horizontal",
+                "decorative": false
+            },
+            "children": []
+        },
+        "a9": {
+            "id": "a9",
+            "type": "Card",
+            "props": {
+                "title": "Profile",
+                "description": "How you appear to your team.",
+                "variant": "raised"
+            },
+            "children": ["a10", "a17"]
+        },
+        "a10": {
+            "id": "a10",
+            "type": "Stack",
+            "props": {
+                "gap": "sm",
+                "direction": "column",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a11", "a12", "a13", "a14", "a15", "a16"]
+        },
+        "a11": {
+            "id": "a11",
+            "type": "Label",
+            "props": {
+                "text": "Display name"
+            },
+            "children": []
+        },
+        "a12": {
+            "id": "a12",
+            "type": "Text",
+            "props": {
+                "text": "Riya Sen",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a13": {
+            "id": "a13",
+            "type": "Label",
+            "props": {
+                "text": "Job title"
+            },
+            "children": []
+        },
+        "a14": {
+            "id": "a14",
+            "type": "Text",
+            "props": {
+                "text": "Staff engineer",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a15": {
+            "id": "a15",
+            "type": "Label",
+            "props": {
+                "text": "Time zone"
+            },
+            "children": []
+        },
+        "a16": {
+            "id": "a16",
+            "type": "Text",
+            "props": {
+                "text": "Asia/Kolkata",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a17": {
+            "id": "a17",
+            "type": "Button",
+            "props": {
+                "label": "Edit profile",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a18": {
+            "id": "a18",
+            "type": "Card",
+            "props": {
+                "title": "Plan",
+                "description": "You are on the Pro plan.",
+                "variant": "raised"
+            },
+            "children": ["a19", "a20", "a21"]
+        },
+        "a19": {
+            "id": "a19",
+            "type": "Progress",
+            "props": {
+                "value": 64,
+                "label": "Seats used",
+                "max": 100,
+                "indeterminate": false,
+                "shape": "bar",
+                "variant": "primary"
+            },
+            "children": []
+        },
+        "a20": {
+            "id": "a20",
+            "type": "Text",
+            "props": {
+                "text": "16 of 25 seats used",
+                "variant": "small",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a21": {
+            "id": "a21",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a22", "a23"]
+        },
+        "a22": {
+            "id": "a22",
+            "type": "Button",
+            "props": {
+                "label": "Upgrade plan",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a23": {
+            "id": "a23",
+            "type": "Button",
+            "props": {
+                "label": "View invoices",
+                "variant": "ghost",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a24": {
+            "id": "a24",
+            "type": "Card",
+            "props": {
+                "title": "Notifications",
+                "description": "Choose what we email you about.",
+                "variant": "raised"
+            },
+            "children": ["a25", "a29"]
+        },
+        "a25": {
+            "id": "a25",
+            "type": "List",
+            "props": {
+                "as": "ul"
+            },
+            "children": ["a26", "a27", "a28"]
+        },
+        "a26": {
+            "id": "a26",
+            "type": "ListItem",
+            "props": {
+                "text": "Weekly summary: on"
+            },
+            "children": []
+        },
+        "a27": {
+            "id": "a27",
+            "type": "ListItem",
+            "props": {
+                "text": "Mentions: on"
+            },
+            "children": []
+        },
+        "a28": {
+            "id": "a28",
+            "type": "ListItem",
+            "props": {
+                "text": "Product news: off"
+            },
+            "children": []
+        },
+        "a29": {
+            "id": "a29",
+            "type": "Button",
+            "props": {
+                "label": "Change notifications",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a30": {
+            "id": "a30",
+            "type": "Card",
+            "props": {
+                "title": "Sessions",
+                "description": "Devices signed in to your account.",
+                "variant": "raised"
+            },
+            "children": ["a31", "a32"]
+        },
+        "a31": {
+            "id": "a31",
+            "type": "Table",
+            "props": {
+                "columns": ["Device", "Location", "Last active"],
+                "rows": [
+                    "MacBook Pro",
+                    "Kolkata",
+                    "Now",
+                    "Pixel 9",
+                    "Kolkata",
+                    "2 hours ago",
+                    "iPad",
+                    "Mumbai",
+                    "3 days ago"
+                ],
+                "density": "comfortable"
+            },
+            "children": []
+        },
+        "a32": {
+            "id": "a32",
+            "type": "Button",
+            "props": {
+                "label": "Sign out everywhere",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a33": {
+            "id": "a33",
+            "type": "Card",
+            "props": {
+                "title": "Danger zone",
+                "variant": "outline"
+            },
+            "children": ["a34", "a35"]
+        },
+        "a34": {
+            "id": "a34",
+            "type": "Text",
+            "props": {
+                "text": "Deleting your account removes all your data.",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a35": {
+            "id": "a35",
+            "type": "Button",
+            "props": {
+                "label": "Delete account",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a36": {
+            "id": "a36",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a37", "a38"]
+        },
+        "a37": {
+            "id": "a37",
+            "type": "Link",
+            "props": {
+                "label": "Privacy",
+                "href": "/privacy",
+                "variant": "muted",
+                "active": false,
+                "disabled": false,
+                "target": "_self"
+            },
+            "children": []
+        },
+        "a38": {
+            "id": "a38",
+            "type": "Link",
+            "props": {
+                "label": "Terms",
+                "href": "/terms",
+                "variant": "muted",
+                "active": false,
+                "disabled": false,
+                "target": "_self"
+            },
+            "children": []
+        }
+    },
+    "lastId": 1
+}

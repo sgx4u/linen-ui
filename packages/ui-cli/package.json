@@ -1,0 +1,54 @@
+{
+    "name": "@linen-ui/cli",
+    "version": "1.0.0",
+    "private": true,
+    "description": "The command of linen-ui, which people run as npx linen-ui. Never published on its own.",
+    "license": "MIT",
+    "author": "Subhajit Ghosh",
+    "type": "module",
+    "exports": {
+        "./palette": "./src/palette.mjs",
+        "./theme": "./src/theme.mjs",
+        "./scripts/*": "./scripts/*",
+        "./package.json": "./package.json"
+    },
+    "engines": {
+        "node": "^22.22.1 || ^24.11.0 || >=26"
+    },
+    "scripts": {
+        "lint": "eslint . --max-warnings 0",
+        "typecheck": "tsc --noEmit",
+        "test": "node --test \"src/**/*.test.mjs\" \"scripts/*.test.mjs\"",
+        "build:registry": "node scripts/build-registry.mjs"
+    },
+    "dependencies": {
+        "@sgx4u/code": "catalog:",
+        "@sgx4u/json": "catalog:",
+        "@sgx4u/object": "catalog:"
+    },
+    "devDependencies": {
+        "@repo/eslint-config": "workspace:*",
+        "@repo/prettier-config": "workspace:*",
+        "@repo/tsconfig": "workspace:*",
+        "@sgx4u/array": "catalog:",
+        "@sgx4u/color": "catalog:",
+        "@sgx4u/date-time": "catalog:",
+        "@sgx4u/file": "catalog:",
+        "@sgx4u/locale": "catalog:",
+        "@sgx4u/number": "catalog:",
+        "@sgx4u/qr-code": "catalog:",
+        "@sgx4u/security": "catalog:",
+        "@sgx4u/string": "catalog:",
+        "@sgx4u/validate": "catalog:",
+        "@tanstack/react-form": "catalog:",
+        "@types/react": "catalog:",
+        "@types/react-dom": "catalog:",
+        "eslint": "catalog:",
+        "linen-ui": "workspace:*",
+        "lucide-react": "catalog:",
+        "prettier": "catalog:",
+        "react": "catalog:",
+        "react-dom": "catalog:",
+        "typescript": "catalog:"
+    }
+}

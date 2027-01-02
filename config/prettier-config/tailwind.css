@@ -1,2 +1,2 @@
-/* The Theme the class names are sorted with. */
-@import "tailwindcss";
+/* The Theme the class names are sorted with. It is read from the sources, so the order needs no build. */
+@import "../../packages/ui-core/styles/globals.css";

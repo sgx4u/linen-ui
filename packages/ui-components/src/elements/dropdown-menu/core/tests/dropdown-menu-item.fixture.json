@@ -1,0 +1,35 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "href": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "tone": {
+                "type": "string",
+                "enum": [
+                    "plain",
+                    "primary",
+                    "secondary",
+                    "success",
+                    "warn",
+                    "danger",
+                    "muted"
+                ],
+                "default": "plain"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["sm", "md", "lg"],
+                "default": "md"
+            }
+        },
+        "required": ["label", "href"],
+        "additionalProperties": false
+    }
+}

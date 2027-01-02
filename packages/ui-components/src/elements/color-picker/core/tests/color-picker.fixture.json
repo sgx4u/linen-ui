@@ -1,0 +1,53 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "name": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "string",
+                "default": "#000000"
+            },
+            "mode": {
+                "type": "string",
+                "enum": ["solid", "gradient", "both"],
+                "default": "solid"
+            },
+            "alpha": {
+                "type": "boolean",
+                "default": false
+            },
+            "format": {
+                "type": "string",
+                "enum": ["hex", "rgb", "hsl"],
+                "default": "hex"
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["outline", "filled", "ghost", "border"],
+                "default": "outline"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "state": {
+                "type": "string",
+                "enum": ["none", "success", "warn", "danger"],
+                "default": "none"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

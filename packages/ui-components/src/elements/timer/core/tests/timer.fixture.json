@@ -1,0 +1,18 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "endsAt": {
+                "type": "string",
+                "format": "date-time"
+            },
+            "label": {
+                "type": "string",
+                "default": "Time remaining"
+            }
+        },
+        "required": ["endsAt"],
+        "additionalProperties": false
+    }
+}

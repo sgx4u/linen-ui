@@ -1,0 +1,68 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "primary",
+                    "primary-light",
+                    "primary-outline",
+                    "secondary",
+                    "secondary-light",
+                    "secondary-outline",
+                    "success",
+                    "success-light",
+                    "success-outline",
+                    "warn",
+                    "warn-light",
+                    "warn-outline",
+                    "danger",
+                    "danger-light",
+                    "danger-outline",
+                    "muted",
+                    "muted-light",
+                    "muted-outline",
+                    "outline"
+                ],
+                "default": "primary"
+            },
+            "size": {
+                "type": "string",
+                "enum": [
+                    "xs",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "2xl",
+                    "status-sm",
+                    "status",
+                    "status-lg"
+                ],
+                "default": "md"
+            },
+            "radius": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "2xl",
+                    "3xl",
+                    "4xl",
+                    "full"
+                ],
+                "default": "full"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

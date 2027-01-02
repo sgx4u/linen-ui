@@ -1,0 +1,33 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "options": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "name": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "default": []
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": ["label", "options"],
+        "additionalProperties": false
+    }
+}

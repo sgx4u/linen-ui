@@ -1,0 +1,11 @@
+{
+    "extends": "@repo/tsconfig/node.json",
+    "compilerOptions": {
+        "allowJs": true,
+        "checkJs": true,
+        "exactOptionalPropertyTypes": true,
+        "noEmit": true
+    },
+    "include": ["src/*.mjs", "scripts/*.mjs"],
+    "exclude": ["**/*.test.mjs"]
+}

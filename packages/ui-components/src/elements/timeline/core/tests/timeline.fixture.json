@@ -1,0 +1,30 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "orientation": {
+                "type": "string",
+                "enum": [
+                    "vertical",
+                    "horizontal",
+                    "vertical-reverse",
+                    "horizontal-reverse"
+                ],
+                "default": "vertical"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["filled", "outline", "content"],
+                "default": "outline"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

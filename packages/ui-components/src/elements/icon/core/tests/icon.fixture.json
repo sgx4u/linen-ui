@@ -1,0 +1,54 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "name": {
+                "type": "string",
+                "enum": [
+                    "chevron-up",
+                    "chevron-down",
+                    "chevron-left",
+                    "chevron-right",
+                    "arrow-up",
+                    "arrow-down",
+                    "arrow-left",
+                    "arrow-right",
+                    "arrow-up-left",
+                    "arrow-up-right",
+                    "arrow-down-left",
+                    "arrow-down-right",
+                    "chevrons-up",
+                    "chevrons-down",
+                    "chevrons-left",
+                    "chevrons-right",
+                    "arrow-big-up",
+                    "arrow-big-down",
+                    "arrow-big-left",
+                    "arrow-big-right",
+                    "move-up",
+                    "move-down",
+                    "move-left",
+                    "move-right",
+                    "move-up-left",
+                    "move-up-right",
+                    "move-down-left",
+                    "move-down-right",
+                    "eye",
+                    "eye-off",
+                    "check"
+                ]
+            },
+            "label": {
+                "type": "string"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            }
+        },
+        "required": ["name"],
+        "additionalProperties": false
+    }
+}

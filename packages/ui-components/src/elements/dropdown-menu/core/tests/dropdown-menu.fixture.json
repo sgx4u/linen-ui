@@ -1,0 +1,24 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "defaultOpen": {
+                "type": "boolean",
+                "default": false
+            },
+            "effects": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "enum": ["stagger"]
+                }
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

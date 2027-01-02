@@ -1,0 +1,38 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "columns": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "cards": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "cardColumns": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "name": {
+                "type": "string"
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": ["label", "columns", "cards", "cardColumns"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string",
+                "default": "Search"
+            },
+            "name": {
+                "type": "string"
+            },
+            "placeholder": {
+                "type": "string",
+                "default": "Search…"
+            },
+            "defaultValue": {
+                "type": "string",
+                "default": ""
+            },
+            "defaultOpen": {
+                "type": "boolean",
+                "default": false
+            },
+            "shortcut": {
+                "type": "string",
+                "format": "shortcut"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["sm", "md", "lg"],
+                "default": "md"
+            },
+            "effects": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "enum": ["bounce"]
+                }
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "anchor": {
+                "type": "string"
+            },
+            "direction": {
+                "type": "string",
+                "enum": ["column", "row"],
+                "default": "column"
+            },
+            "gap": {
+                "type": "string",
+                "enum": ["none", "xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "align": {
+                "type": "string",
+                "enum": ["stretch", "start", "center", "end"],
+                "default": "stretch"
+            },
+            "justify": {
+                "type": "string",
+                "enum": ["start", "center", "end", "between"],
+                "default": "start"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

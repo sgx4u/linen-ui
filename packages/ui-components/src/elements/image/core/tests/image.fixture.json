@@ -1,0 +1,31 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "src": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "alt": {
+                "type": "string"
+            },
+            "placeholder": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "fit": {
+                "type": "string",
+                "enum": ["cover", "contain"],
+                "default": "cover"
+            },
+            "loading": {
+                "type": "string",
+                "enum": ["lazy", "eager"],
+                "default": "lazy"
+            }
+        },
+        "required": ["src", "alt"],
+        "additionalProperties": false
+    }
+}

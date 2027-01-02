@@ -1,0 +1,31 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "pictures": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "format": "uri-reference"
+                }
+            },
+            "alts": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "layout": {
+                "type": "string",
+                "enum": ["grid", "masonry"],
+                "default": "grid"
+            }
+        },
+        "required": ["label", "pictures", "alts"],
+        "additionalProperties": false
+    }
+}

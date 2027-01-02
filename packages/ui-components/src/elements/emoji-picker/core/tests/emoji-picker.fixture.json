@@ -1,0 +1,49 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string",
+                "default": "Pick an emoji"
+            },
+            "name": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "string",
+                "default": ""
+            },
+            "defaultSkinTone": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "light",
+                    "medium-light",
+                    "medium",
+                    "medium-dark",
+                    "dark"
+                ],
+                "default": "none"
+            },
+            "columns": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 8
+            },
+            "maxVersion": {
+                "type": "number",
+                "minimum": 0,
+                "default": 15
+            },
+            "recent": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

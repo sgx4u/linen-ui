@@ -1,0 +1,71 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "before": {
+                "type": "string",
+                "default": ""
+            },
+            "after": {
+                "type": "string",
+                "default": ""
+            },
+            "patch": {
+                "type": "string"
+            },
+            "language": {
+                "type": "string",
+                "default": "tsx"
+            },
+            "fileName": {
+                "type": "string"
+            },
+            "label": {
+                "type": "string",
+                "default": "Code changes"
+            },
+            "view": {
+                "type": "string",
+                "enum": ["unified", "split"],
+                "default": "unified"
+            },
+            "controls": {
+                "type": "boolean",
+                "default": true
+            },
+            "theme": {
+                "type": "string",
+                "enum": [
+                    "light",
+                    "paper",
+                    "rose",
+                    "frost",
+                    "sage",
+                    "dark",
+                    "midnight",
+                    "forest",
+                    "sunset",
+                    "contrast"
+                ]
+            },
+            "darkTheme": {
+                "type": "string",
+                "enum": [
+                    "light",
+                    "paper",
+                    "rose",
+                    "frost",
+                    "sage",
+                    "dark",
+                    "midnight",
+                    "forest",
+                    "sunset",
+                    "contrast"
+                ]
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

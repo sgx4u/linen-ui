@@ -1,0 +1,15 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "variant": {
+                "type": "string",
+                "enum": ["dark", "light", "transparent"],
+                "default": "dark"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

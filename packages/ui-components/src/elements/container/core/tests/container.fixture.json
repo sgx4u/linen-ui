@@ -1,0 +1,18 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "anchor": {
+                "type": "string"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["mobile", "tablet", "laptop", "desktop", "wide"],
+                "default": "desktop"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

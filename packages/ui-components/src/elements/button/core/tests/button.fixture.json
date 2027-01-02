@@ -1,0 +1,89 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "type": {
+                "type": "string",
+                "enum": ["button", "submit"],
+                "default": "button"
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "primary",
+                    "primary-ghost",
+                    "primary-light",
+                    "primary-outline",
+                    "secondary",
+                    "secondary-ghost",
+                    "secondary-light",
+                    "secondary-outline",
+                    "success",
+                    "success-ghost",
+                    "success-light",
+                    "success-outline",
+                    "warn",
+                    "warn-ghost",
+                    "warn-light",
+                    "warn-outline",
+                    "danger",
+                    "danger-ghost",
+                    "danger-light",
+                    "danger-outline",
+                    "muted",
+                    "muted-ghost",
+                    "muted-light",
+                    "muted-outline",
+                    "outline",
+                    "ghost",
+                    "dark",
+                    "link",
+                    "plain"
+                ],
+                "default": "primary"
+            },
+            "size": {
+                "type": "string",
+                "enum": [
+                    "xs",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "icon-xs",
+                    "icon-sm",
+                    "icon",
+                    "icon-lg",
+                    "icon-xl",
+                    "link",
+                    "wrapper"
+                ],
+                "default": "md"
+            },
+            "effects": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "enum": [
+                        "ripple",
+                        "shine",
+                        "glow",
+                        "magnet",
+                        "squish",
+                        "confetti"
+                    ]
+                }
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "defaultStep": { "type": "string" },
+            "action": { "type": "string", "format": "uri-reference" },
+            "method": {
+                "type": "string",
+                "enum": ["post", "get"],
+                "default": "post"
+            },
+            "disabled": { "type": "boolean", "default": false },
+            "autoAdvance": { "type": "boolean", "default": false },
+            "variant": {
+                "type": "string",
+                "enum": ["dots", "bar"],
+                "default": "dots"
+            },
+            "submitLabel": { "type": "string", "default": "Submit" }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,11 @@
+{
+    // A tsconfig has comments and trailing commas.
+    "compilerOptions": {
+        "strict": true,
+        "jsx": "preserve",
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    },
+    "include": ["src"]
+}

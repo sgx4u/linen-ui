@@ -1,0 +1,31 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "text": {
+                "type": "string"
+            },
+            "label": {
+                "type": "string",
+                "default": "QR code"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "shape": {
+                "type": "string",
+                "enum": ["square", "dots"],
+                "default": "square"
+            },
+            "errorCorrection": {
+                "type": "string",
+                "enum": ["low", "medium", "quartile", "high"]
+            }
+        },
+        "required": ["text"],
+        "additionalProperties": false
+    }
+}

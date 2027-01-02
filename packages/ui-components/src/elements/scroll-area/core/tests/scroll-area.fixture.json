@@ -1,0 +1,42 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "height": {
+                "type": "number",
+                "minimum": 1
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["vertical", "horizontal", "both"],
+                "default": "both"
+            },
+            "follow": {
+                "type": "boolean",
+                "default": false
+            },
+            "hints": {
+                "type": "boolean",
+                "default": false
+            },
+            "smooth": {
+                "type": "boolean",
+                "default": false
+            },
+            "scrollPageAtEnd": {
+                "type": "boolean",
+                "default": false
+            },
+            "scrollbarGap": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"]
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

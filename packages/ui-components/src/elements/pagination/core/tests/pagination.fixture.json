@@ -1,0 +1,67 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string",
+                "default": "Pagination"
+            },
+            "count": {
+                "type": "integer",
+                "minimum": 1
+            },
+            "href": {
+                "type": "string",
+                "format": "page-url"
+            },
+            "defaultPage": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 1
+            },
+            "siblings": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 1
+            },
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "primary",
+                    "primary-ghost",
+                    "primary-light",
+                    "primary-outline",
+                    "secondary",
+                    "secondary-ghost",
+                    "secondary-light",
+                    "secondary-outline",
+                    "success",
+                    "success-ghost",
+                    "success-light",
+                    "success-outline",
+                    "warn",
+                    "warn-ghost",
+                    "warn-light",
+                    "warn-outline",
+                    "danger",
+                    "danger-ghost",
+                    "danger-light",
+                    "danger-outline",
+                    "muted",
+                    "muted-ghost",
+                    "muted-light",
+                    "muted-outline",
+                    "outline",
+                    "ghost",
+                    "dark",
+                    "link",
+                    "plain"
+                ],
+                "default": "primary"
+            }
+        },
+        "required": ["count"],
+        "additionalProperties": false
+    }
+}

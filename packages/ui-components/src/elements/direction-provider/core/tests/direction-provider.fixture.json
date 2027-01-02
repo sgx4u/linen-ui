@@ -1,0 +1,15 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "dir": {
+                "type": "string",
+                "enum": ["ltr", "rtl"],
+                "default": "ltr"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

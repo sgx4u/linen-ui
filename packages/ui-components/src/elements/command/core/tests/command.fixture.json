@@ -1,0 +1,34 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "options": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "hrefs": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "format": "uri-reference"
+                }
+            },
+            "placeholder": {
+                "type": "string",
+                "default": "Search"
+            },
+            "empty": {
+                "type": "string",
+                "default": "Nothing found"
+            }
+        },
+        "required": ["label", "options"],
+        "additionalProperties": false
+    }
+}

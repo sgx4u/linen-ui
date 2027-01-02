@@ -1,0 +1,29 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["solid", "dashed", "gradient"],
+                "default": "solid"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["sm", "md", "lg"],
+                "default": "sm"
+            },
+            "decorative": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

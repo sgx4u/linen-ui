@@ -1,0 +1,267 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://registry.linen-ui.com/registry.schema.json",
+    "title": "A registry of linen-ui",
+    "description": "The files of one version: `<version>/index.json` is an index, and `<version>/<name>.json` is one Component. The command refuses a file that breaks a rule here, and also these rules that a schema cannot say: the `version` inside a file must equal the version asked for; no two Components of one index share a name or a Node type; no two Nodes share a `type` or a `definition`; the `folder` of a Node is one of the Component's `needs`; the `definitionFile` of a Node without a `folder` is one of the Component's files; no two files of a Component share a name in any letter case; and `javascript` must hold the same files as `files`, each `.tsx` named `.jsx` and each `.ts` named `.js`. Both the command and the build also refuse a file that does not match its own name.",
+    "$defs": {
+        "componentName": {
+            "description": "The folder name of a Component. `catalog` and `components` are the generated files, so they are not Component names.",
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$",
+            "not": {
+                "enum": ["catalog", "components"]
+            }
+        },
+        "needs": {
+            "description": "The other Components its files import: each a Component name, listed once, never the Component itself. An index entry holds the same list as the Component's own file, and the command reads what to copy from the index.",
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+                "$ref": "#/$defs/componentName"
+            }
+        },
+        "nodeType": {
+            "description": "The name of a Node type or a React component, such as Dialog. It is written as code into the generated files.",
+            "type": "string",
+            "pattern": "^[A-Z][A-Za-z0-9]*$",
+            "not": {
+                "enum": [
+                    "ComponentDefinitionType",
+                    "ComponentType",
+                    "PageCatalogType",
+                    "PageRegistryType"
+                ]
+            }
+        },
+        "fileName": {
+            "description": "One file name: lowercase letters, digits, dots and dashes, starting and ending with a letter or a digit, with no `..`, and not a name Windows reserves for a device (con, prn, aux, nul, com1 to com9, lpt1 to lpt9), with or without an extension.",
+            "type": "string",
+            "pattern": "^[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?$",
+            "not": {
+                "anyOf": [
+                    {
+                        "pattern": "\\.\\."
+                    },
+                    {
+                        "pattern": "^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\\.|$)"
+                    }
+                ]
+            }
+        },
+        "fileList": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "path": {
+                        "$ref": "#/$defs/fileName"
+                    },
+                    "text": {
+                        "type": "string"
+                    }
+                },
+                "required": ["path", "text"]
+            }
+        },
+        "index": {
+            "type": "object",
+            "properties": {
+                "version": {
+                    "description": "The version of linen-ui these files belong to.",
+                    "type": "string"
+                },
+                "components": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "name": {
+                                "$ref": "#/$defs/componentName"
+                            },
+                            "types": {
+                                "type": "array",
+                                "uniqueItems": true,
+                                "items": {
+                                    "$ref": "#/$defs/nodeType"
+                                }
+                            },
+                            "description": {
+                                "description": "What the Component is, in a sentence.",
+                                "type": "string"
+                            },
+                            "otherNames": {
+                                "description": "Other names people look for it by, in lower case, such as modal for the Dialog. Only `search` reads them.",
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "helper": {
+                                "type": "boolean"
+                            },
+                            "needs": {
+                                "$ref": "#/$defs/needs"
+                            }
+                        },
+                        "required": ["name", "helper", "needs"]
+                    }
+                }
+            },
+            "required": ["version", "components"]
+        },
+        "component": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "$ref": "#/$defs/componentName"
+                },
+                "version": {
+                    "type": "string"
+                },
+                "nodes": {
+                    "description": "The Nodes of a Page document it draws. Empty when it draws none.",
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/node"
+                    }
+                },
+                "description": {
+                    "description": "What the Component is, in a sentence.",
+                    "type": "string"
+                },
+                "helper": {
+                    "description": "True when the Component stays out of a generated catalog.",
+                    "type": "boolean"
+                },
+                "needs": {
+                    "$ref": "#/$defs/needs"
+                },
+                "packages": {
+                    "description": "The outside packages its files import, each a plain package name with the exact version to install, never a range or a tag.",
+                    "type": "object",
+                    "propertyNames": {
+                        "pattern": "^(?:@[a-z0-9][a-z0-9._-]*/)?[a-z0-9][a-z0-9._-]*$"
+                    },
+                    "additionalProperties": {
+                        "type": "string",
+                        "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?$"
+                    }
+                },
+                "typescript": {
+                    "description": "The files of its folder, at least one. An import of another Component starts with @@linen-components, which the command replaces with the app's alias.",
+                    "$ref": "#/$defs/fileList"
+                },
+                "libraryTypes": {
+                    "description": "The types of linen-ui that the Props of the Component name, with those that these name, as TypeScript source with their comments. Only the documentation reads it: it is never copied into an app. Left out when they name none.",
+                    "type": "string"
+                },
+                "javascript": {
+                    "description": "The same files with the types removed, for a project without TypeScript: `.tsx` becomes `.jsx` and `.ts` becomes `.js`.",
+                    "$ref": "#/$defs/fileList"
+                }
+            },
+            "required": [
+                "name",
+                "version",
+                "nodes",
+                "helper",
+                "needs",
+                "packages",
+                "typescript"
+            ]
+        },
+        "node": {
+            "type": "object",
+            "properties": {
+                "type": {
+                    "description": "The Node type, such as Card.",
+                    "$ref": "#/$defs/nodeType"
+                },
+                "component": {
+                    "description": "The React component of this Component that draws a Node of the type, such as CardModule. Left out, it is the one named like the type.",
+                    "$ref": "#/$defs/nodeType"
+                },
+                "definition": {
+                    "description": "The name its Definition is exported under, which the generated catalog imports. It is a plain name that starts with a lowercase letter, and not a JavaScript reserved word or a name of the generated files.",
+                    "type": "string",
+                    "pattern": "^[a-z][A-Za-z0-9]*$",
+                    "not": {
+                        "enum": [
+                            "arguments",
+                            "await",
+                            "break",
+                            "case",
+                            "catch",
+                            "catalog",
+                            "class",
+                            "const",
+                            "continue",
+                            "debugger",
+                            "default",
+                            "definitions",
+                            "delete",
+                            "do",
+                            "else",
+                            "enum",
+                            "eval",
+                            "export",
+                            "extends",
+                            "false",
+                            "finally",
+                            "for",
+                            "function",
+                            "if",
+                            "implements",
+                            "import",
+                            "in",
+                            "instanceof",
+                            "interface",
+                            "let",
+                            "new",
+                            "null",
+                            "package",
+                            "pageCatalog",
+                            "private",
+                            "protected",
+                            "public",
+                            "return",
+                            "static",
+                            "super",
+                            "switch",
+                            "this",
+                            "throw",
+                            "true",
+                            "try",
+                            "typeof",
+                            "undefined",
+                            "var",
+                            "void",
+                            "while",
+                            "with",
+                            "yield"
+                        ]
+                    }
+                },
+                "definitionFile": {
+                    "description": "The file that exports the Definition, without its extension.",
+                    "type": "string",
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                },
+                "folder": {
+                    "description": "The Component whose folder has the Definition file, one of those in `needs`. Left out, it is this one.",
+                    "$ref": "#/$defs/componentName"
+                }
+            },
+            "required": ["type", "definition", "definitionFile"]
+        }
+    },
+    "oneOf": [
+        {
+            "$ref": "#/$defs/index"
+        },
+        {
+            "$ref": "#/$defs/component"
+        }
+    ]
+}

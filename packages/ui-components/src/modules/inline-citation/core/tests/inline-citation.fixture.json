@@ -1,0 +1,23 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "text": { "type": "string" },
+            "sources": {
+                "type": "array",
+                "items": { "type": "string", "format": "uri-reference" }
+            },
+            "titles": { "type": "array", "items": { "type": "string" } },
+            "label": { "type": "string" },
+            "previousLabel": { "type": "string", "default": "Previous source" },
+            "nextLabel": { "type": "string", "default": "Next source" },
+            "newTabLabel": {
+                "type": "string",
+                "default": "(opens in a new tab)"
+            }
+        },
+        "required": ["sources"],
+        "additionalProperties": false
+    }
+}

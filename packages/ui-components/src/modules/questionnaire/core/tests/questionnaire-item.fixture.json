@@ -1,0 +1,45 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "name": {
+                "type": "string"
+            },
+            "title": {
+                "type": "string"
+            },
+            "description": {
+                "type": "string"
+            },
+            "options": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "other": {
+                "type": "boolean",
+                "default": false
+            },
+            "otherLabel": {
+                "type": "string",
+                "default": "Other"
+            },
+            "multiple": {
+                "type": "boolean",
+                "default": false
+            },
+            "required": {
+                "type": "boolean",
+                "default": false
+            },
+            "requiredMessage": {
+                "type": "string",
+                "default": "This question needs an answer."
+            }
+        },
+        "required": ["name", "title"],
+        "additionalProperties": false
+    }
+}

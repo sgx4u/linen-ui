@@ -1,0 +1,47 @@
+{
+    "name": "@linen-ui/core",
+    "version": "1.0.0",
+    "private": true,
+    "description": "The framework-free core of linen-ui, and the theme, which people import as linen-ui. Never published on its own.",
+    "license": "MIT",
+    "author": "Subhajit Ghosh",
+    "type": "module",
+    "sideEffects": false,
+    "engines": {
+        "node": "^22.22.1 || ^24.11.0 || >=26"
+    },
+    "exports": {
+        ".": "./src/index.ts",
+        "./behaviors": "./src/behaviors/index.ts",
+        "./definitions": "./src/definitions/index.ts",
+        "./page": "./src/page/index.ts",
+        "./agent": "./src/agent/index.ts",
+        "./effects/*": "./src/effects/*.ts",
+        "./styles/*": "./styles/*"
+    },
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint . --max-warnings 0",
+        "test": "vitest run --coverage && node --test eval/set.test.mjs eval/run.test.mjs"
+    },
+    "dependencies": {
+        "@sgx4u/code": "catalog:",
+        "@sgx4u/json": "catalog:",
+        "@sgx4u/object": "catalog:"
+    },
+    "devDependencies": {
+        "@repo/eslint-config": "workspace:*",
+        "@repo/tsconfig": "workspace:*",
+        "@types/react": "catalog:",
+        "@types/react-dom": "catalog:",
+        "@vitest/browser-playwright": "catalog:",
+        "@vitest/coverage-v8": "catalog:",
+        "eslint": "catalog:",
+        "playwright": "catalog:",
+        "react": "catalog:",
+        "react-dom": "catalog:",
+        "tailwindcss": "catalog:",
+        "typescript": "catalog:",
+        "vitest": "catalog:"
+    }
+}

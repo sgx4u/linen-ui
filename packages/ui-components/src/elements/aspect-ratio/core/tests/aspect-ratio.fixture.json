@@ -1,0 +1,15 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "ratio": {
+                "type": "string",
+                "enum": ["square", "video", "wide", "portrait"],
+                "default": "video"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

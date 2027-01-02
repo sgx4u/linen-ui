@@ -1,0 +1,61 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": {
+                "type": "string"
+            },
+            "description": {
+                "type": "string"
+            },
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "raised",
+                    "outline",
+                    "lift",
+                    "press",
+                    "glow",
+                    "soft",
+                    "inset",
+                    "accent",
+                    "gradient",
+                    "stacked",
+                    "glass",
+                    "liquid"
+                ],
+                "default": "raised"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "radius": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "2xl",
+                    "3xl",
+                    "4xl",
+                    "full"
+                ],
+                "default": "xl"
+            },
+            "effects": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "enum": ["spotlight", "beam"]
+                }
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

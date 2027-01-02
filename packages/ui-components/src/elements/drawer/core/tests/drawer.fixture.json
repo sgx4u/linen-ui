@@ -1,0 +1,21 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "triggerLabel": { "type": "string", "default": "Open" },
+            "defaultOpen": { "type": "boolean", "default": false },
+            "modal": { "type": "boolean", "default": true },
+            "side": {
+                "type": "string",
+                "enum": ["bottom", "top", "start", "end", "left", "right"],
+                "default": "bottom"
+            },
+            "showHandle": { "type": "boolean", "default": true }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,40 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "string",
+                "format": "date"
+            },
+            "min": {
+                "type": "string",
+                "format": "date"
+            },
+            "max": {
+                "type": "string",
+                "format": "date"
+            },
+            "weekStart": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7,
+                "default": 7
+            },
+            "locale": {
+                "type": "string",
+                "format": "locale",
+                "default": "en"
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

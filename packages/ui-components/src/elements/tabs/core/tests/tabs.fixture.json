@@ -1,0 +1,32 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "tabs": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "defaultValue": {
+                "type": "string"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["filled", "pill", "outline", "underline"],
+                "default": "filled"
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            }
+        },
+        "required": ["label", "tabs"],
+        "additionalProperties": false
+    }
+}

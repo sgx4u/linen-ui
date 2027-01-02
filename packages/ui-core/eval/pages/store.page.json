@@ -1,0 +1,874 @@
+{
+    "root": "n1",
+    "nodes": {
+        "n1": {
+            "id": "n1",
+            "type": "Container",
+            "props": {
+                "size": "desktop"
+            },
+            "children": ["a1"]
+        },
+        "a1": {
+            "id": "a1",
+            "type": "Stack",
+            "props": {
+                "gap": "xl",
+                "direction": "column",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a2", "a7", "a12", "a15", "a54", "a62", "a77", "a78"]
+        },
+        "a2": {
+            "id": "a2",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a3", "a4"]
+        },
+        "a3": {
+            "id": "a3",
+            "type": "Text",
+            "props": {
+                "text": "Northwind Store",
+                "as": "h1",
+                "variant": "display"
+            },
+            "children": []
+        },
+        "a4": {
+            "id": "a4",
+            "type": "ButtonGroup",
+            "props": {
+                "label": "Order actions",
+                "orientation": "row"
+            },
+            "children": ["a5", "a6"]
+        },
+        "a5": {
+            "id": "a5",
+            "type": "Button",
+            "props": {
+                "label": "Export orders",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a6": {
+            "id": "a6",
+            "type": "Button",
+            "props": {
+                "label": "New order",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a7": {
+            "id": "a7",
+            "type": "Grid",
+            "props": {
+                "columns": "4",
+                "gap": "md"
+            },
+            "children": ["a8", "a9", "a10", "a11"]
+        },
+        "a8": {
+            "id": "a8",
+            "type": "Stats",
+            "props": {
+                "label": "Revenue",
+                "value": "$48,200",
+                "helper": "+12% vs last week",
+                "trend": "up"
+            },
+            "children": []
+        },
+        "a9": {
+            "id": "a9",
+            "type": "Stats",
+            "props": {
+                "label": "Orders",
+                "value": "312",
+                "helper": "+8% vs last week",
+                "trend": "up"
+            },
+            "children": []
+        },
+        "a10": {
+            "id": "a10",
+            "type": "Stats",
+            "props": {
+                "label": "Refunds",
+                "value": "9",
+                "helper": "+2 vs last week",
+                "trend": "down"
+            },
+            "children": []
+        },
+        "a11": {
+            "id": "a11",
+            "type": "Stats",
+            "props": {
+                "label": "Avg. order",
+                "value": "$154",
+                "helper": "No change",
+                "trend": "neutral"
+            },
+            "children": []
+        },
+        "a12": {
+            "id": "a12",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a13", "a14"]
+        },
+        "a13": {
+            "id": "a13",
+            "type": "Text",
+            "props": {
+                "text": "Recent orders",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a14": {
+            "id": "a14",
+            "type": "Table",
+            "props": {
+                "caption": "Last eight orders",
+                "columns": ["Order", "Customer", "Total", "Status"],
+                "rows": [
+                    "#1048",
+                    "Maya Patel",
+                    "$212.00",
+                    "Paid",
+                    "#1047",
+                    "Leo Brandt",
+                    "$58.50",
+                    "Paid",
+                    "#1046",
+                    "Aiko Mori",
+                    "$340.00",
+                    "Pending",
+                    "#1045",
+                    "Carlos Ruiz",
+                    "$19.99",
+                    "Refunded",
+                    "#1044",
+                    "Nina Shah",
+                    "$129.00",
+                    "Paid",
+                    "#1043",
+                    "Tom Becker",
+                    "$75.25",
+                    "Paid",
+                    "#1042",
+                    "Zara Ali",
+                    "$410.00",
+                    "Pending",
+                    "#1041",
+                    "Ivan Petrov",
+                    "$64.00",
+                    "Paid"
+                ],
+                "density": "comfortable"
+            },
+            "children": []
+        },
+        "a15": {
+            "id": "a15",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a16", "a17"]
+        },
+        "a16": {
+            "id": "a16",
+            "type": "Text",
+            "props": {
+                "text": "Top products",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a17": {
+            "id": "a17",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": ["a18", "a24", "a30", "a36", "a42", "a48"]
+        },
+        "a18": {
+            "id": "a18",
+            "type": "Card",
+            "props": {
+                "title": "Trail backpack",
+                "description": "45 litre pack with a rain cover.",
+                "variant": "raised"
+            },
+            "children": ["a19", "a20", "a23"]
+        },
+        "a19": {
+            "id": "a19",
+            "type": "Image",
+            "props": {
+                "src": "/img/backpack.jpg",
+                "alt": "Trail backpack",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a20": {
+            "id": "a20",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a21", "a22"]
+        },
+        "a21": {
+            "id": "a21",
+            "type": "Text",
+            "props": {
+                "text": "$129",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a22": {
+            "id": "a22",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a23": {
+            "id": "a23",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a24": {
+            "id": "a24",
+            "type": "Card",
+            "props": {
+                "title": "Canvas tent",
+                "description": "Four-person tent for three seasons.",
+                "variant": "raised"
+            },
+            "children": ["a25", "a26", "a29"]
+        },
+        "a25": {
+            "id": "a25",
+            "type": "Image",
+            "props": {
+                "src": "/img/tent.jpg",
+                "alt": "Canvas tent",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a26": {
+            "id": "a26",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a27", "a28"]
+        },
+        "a27": {
+            "id": "a27",
+            "type": "Text",
+            "props": {
+                "text": "$349",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a28": {
+            "id": "a28",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a29": {
+            "id": "a29",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a30": {
+            "id": "a30",
+            "type": "Card",
+            "props": {
+                "title": "Down jacket",
+                "description": "Light jacket rated to minus ten.",
+                "variant": "raised"
+            },
+            "children": ["a31", "a32", "a35"]
+        },
+        "a31": {
+            "id": "a31",
+            "type": "Image",
+            "props": {
+                "src": "/img/jacket.jpg",
+                "alt": "Down jacket",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a32": {
+            "id": "a32",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a33", "a34"]
+        },
+        "a33": {
+            "id": "a33",
+            "type": "Text",
+            "props": {
+                "text": "$189",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a34": {
+            "id": "a34",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a35": {
+            "id": "a35",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a36": {
+            "id": "a36",
+            "type": "Card",
+            "props": {
+                "title": "Hiking boots",
+                "description": "Waterproof leather boots.",
+                "variant": "raised"
+            },
+            "children": ["a37", "a38", "a41"]
+        },
+        "a37": {
+            "id": "a37",
+            "type": "Image",
+            "props": {
+                "src": "/img/boots.jpg",
+                "alt": "Hiking boots",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a38": {
+            "id": "a38",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a39", "a40"]
+        },
+        "a39": {
+            "id": "a39",
+            "type": "Text",
+            "props": {
+                "text": "$159",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a40": {
+            "id": "a40",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a41": {
+            "id": "a41",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a42": {
+            "id": "a42",
+            "type": "Card",
+            "props": {
+                "title": "Head torch",
+                "description": "Rechargeable torch with a red mode.",
+                "variant": "raised"
+            },
+            "children": ["a43", "a44", "a47"]
+        },
+        "a43": {
+            "id": "a43",
+            "type": "Image",
+            "props": {
+                "src": "/img/torch.jpg",
+                "alt": "Head torch",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a44": {
+            "id": "a44",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a45", "a46"]
+        },
+        "a45": {
+            "id": "a45",
+            "type": "Text",
+            "props": {
+                "text": "$39",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a46": {
+            "id": "a46",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a47": {
+            "id": "a47",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a48": {
+            "id": "a48",
+            "type": "Card",
+            "props": {
+                "title": "Water filter",
+                "description": "Pocket filter for streams and taps.",
+                "variant": "raised"
+            },
+            "children": ["a49", "a50", "a53"]
+        },
+        "a49": {
+            "id": "a49",
+            "type": "Image",
+            "props": {
+                "src": "/img/filter.jpg",
+                "alt": "Water filter",
+                "fit": "cover",
+                "loading": "lazy"
+            },
+            "children": []
+        },
+        "a50": {
+            "id": "a50",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a51", "a52"]
+        },
+        "a51": {
+            "id": "a51",
+            "type": "Text",
+            "props": {
+                "text": "$45",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a52": {
+            "id": "a52",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a53": {
+            "id": "a53",
+            "type": "Button",
+            "props": {
+                "label": "Edit product",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a54": {
+            "id": "a54",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a55", "a56"]
+        },
+        "a55": {
+            "id": "a55",
+            "type": "Text",
+            "props": {
+                "text": "Low stock",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a56": {
+            "id": "a56",
+            "type": "List",
+            "props": {
+                "as": "ul"
+            },
+            "children": ["a57", "a58", "a59", "a60", "a61"]
+        },
+        "a57": {
+            "id": "a57",
+            "type": "ListItem",
+            "props": {
+                "text": "Canvas tent: 3 left"
+            },
+            "children": []
+        },
+        "a58": {
+            "id": "a58",
+            "type": "ListItem",
+            "props": {
+                "text": "Head torch: 6 left"
+            },
+            "children": []
+        },
+        "a59": {
+            "id": "a59",
+            "type": "ListItem",
+            "props": {
+                "text": "Camp mug: 2 left"
+            },
+            "children": []
+        },
+        "a60": {
+            "id": "a60",
+            "type": "ListItem",
+            "props": {
+                "text": "Trekking poles: 5 left"
+            },
+            "children": []
+        },
+        "a61": {
+            "id": "a61",
+            "type": "ListItem",
+            "props": {
+                "text": "Dry bag: 1 left"
+            },
+            "children": []
+        },
+        "a62": {
+            "id": "a62",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a63", "a64"]
+        },
+        "a63": {
+            "id": "a63",
+            "type": "Text",
+            "props": {
+                "text": "Support team",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a64": {
+            "id": "a64",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "lg",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a65", "a68", "a71", "a74"]
+        },
+        "a65": {
+            "id": "a65",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "center",
+                "justify": "start"
+            },
+            "children": ["a66", "a67"]
+        },
+        "a66": {
+            "id": "a66",
+            "type": "Avatar",
+            "props": {
+                "name": "Dana Kim",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a67": {
+            "id": "a67",
+            "type": "Text",
+            "props": {
+                "text": "Dana Kim",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a68": {
+            "id": "a68",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "center",
+                "justify": "start"
+            },
+            "children": ["a69", "a70"]
+        },
+        "a69": {
+            "id": "a69",
+            "type": "Avatar",
+            "props": {
+                "name": "Femi Ade",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a70": {
+            "id": "a70",
+            "type": "Text",
+            "props": {
+                "text": "Femi Ade",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a71": {
+            "id": "a71",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "center",
+                "justify": "start"
+            },
+            "children": ["a72", "a73"]
+        },
+        "a72": {
+            "id": "a72",
+            "type": "Avatar",
+            "props": {
+                "name": "Lars Holm",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a73": {
+            "id": "a73",
+            "type": "Text",
+            "props": {
+                "text": "Lars Holm",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a74": {
+            "id": "a74",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "center",
+                "justify": "start"
+            },
+            "children": ["a75", "a76"]
+        },
+        "a75": {
+            "id": "a75",
+            "type": "Avatar",
+            "props": {
+                "name": "Rosa Vega",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a76": {
+            "id": "a76",
+            "type": "Text",
+            "props": {
+                "text": "Rosa Vega",
+                "as": "p",
+                "variant": "body"
+            },
+            "children": []
+        },
+        "a77": {
+            "id": "a77",
+            "type": "Separator",
+            "props": {
+                "orientation": "horizontal",
+                "decorative": false
+            },
+            "children": []
+        },
+        "a78": {
+            "id": "a78",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "gap": "md",
+                "align": "stretch"
+            },
+            "children": ["a79", "a80", "a81"]
+        },
+        "a79": {
+            "id": "a79",
+            "type": "Text",
+            "props": {
+                "text": "Northwind Traders",
+                "variant": "small",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a80": {
+            "id": "a80",
+            "type": "Link",
+            "props": {
+                "label": "Shipping policy",
+                "href": "/shipping",
+                "variant": "muted",
+                "active": false,
+                "disabled": false,
+                "target": "_self"
+            },
+            "children": []
+        },
+        "a81": {
+            "id": "a81",
+            "type": "Link",
+            "props": {
+                "label": "Returns",
+                "href": "/returns",
+                "variant": "muted",
+                "active": false,
+                "disabled": false,
+                "target": "_self"
+            },
+            "children": []
+        }
+    },
+    "lastId": 1
+}

@@ -1,0 +1,52 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "value": {
+                "type": "number",
+                "minimum": 0,
+                "default": 0
+            },
+            "max": {
+                "type": "number",
+                "minimum": 0,
+                "default": 100
+            },
+            "indeterminate": {
+                "type": "boolean",
+                "default": false
+            },
+            "shape": {
+                "type": "string",
+                "enum": ["bar", "ring"],
+                "default": "bar"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["primary", "secondary", "success", "warn", "danger"],
+                "default": "primary"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["sm", "md", "lg"],
+                "default": "md"
+            },
+            "fill": {
+                "type": "string",
+                "enum": ["solid", "gradient", "striped", "shine", "slide"],
+                "default": "solid"
+            },
+            "label": {
+                "type": "string",
+                "default": "Progress"
+            },
+            "details": {
+                "type": "array",
+                "items": { "type": "string" }
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

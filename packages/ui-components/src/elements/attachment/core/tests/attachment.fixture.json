@@ -1,0 +1,36 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": {
+                "type": "string"
+            },
+            "description": {
+                "type": "string"
+            },
+            "src": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "state": {
+                "type": "string",
+                "enum": [
+                    "ready",
+                    "waiting",
+                    "uploading",
+                    "processing",
+                    "failed"
+                ],
+                "default": "ready"
+            },
+            "layout": {
+                "type": "string",
+                "enum": ["row", "picture", "compact"],
+                "default": "row"
+            }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+    }
+}

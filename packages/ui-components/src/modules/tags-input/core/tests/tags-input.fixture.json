@@ -1,0 +1,77 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "name": {
+                "type": "string"
+            },
+            "placeholder": {
+                "type": "string"
+            },
+            "options": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "defaultValue": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "default": []
+            },
+            "delimiters": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "default": ["Enter", ","]
+            },
+            "max": {
+                "type": "number"
+            },
+            "allowDuplicates": {
+                "type": "boolean",
+                "default": false
+            },
+            "onlyOptions": {
+                "type": "boolean",
+                "default": false
+            },
+            "addOnBlur": {
+                "type": "boolean",
+                "default": false
+            },
+            "required": {
+                "type": "boolean",
+                "default": false
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["outline", "filled", "ghost", "border"],
+                "default": "outline"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "state": {
+                "type": "string",
+                "enum": ["none", "success", "warn", "danger"],
+                "default": "none"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

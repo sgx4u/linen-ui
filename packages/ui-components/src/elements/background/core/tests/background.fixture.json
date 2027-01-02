@@ -1,0 +1,21 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "bg-gradient",
+                    "pulse",
+                    "static",
+                    "animated",
+                    "pattern"
+                ],
+                "default": "bg-gradient"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

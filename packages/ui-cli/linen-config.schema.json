@@ -1,0 +1,111 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://registry.linen-ui.com/linen-config.schema.json",
+    "title": "linen.config.json",
+    "description": "What the command of linen-ui reads in an app. `init` writes it, and `add`, `update` and `remove` keep the record of copied Components in it. An app needs `components` and `alias`, or `shared`; and `css` unless it is a shared package.",
+    "type": "object",
+    "properties": {
+        "$schema": {
+            "type": "string"
+        },
+        "framework": {
+            "description": "The kind of app. `package` is a shared package of a workspace that holds the Components.",
+            "enum": ["next", "vite", "package"]
+        },
+        "typescript": {
+            "description": "False for a project without TypeScript.",
+            "type": "boolean"
+        },
+        "components": {
+            "description": "Folder of the Components, relative to the app's root, written with /.",
+            "type": "string"
+        },
+        "alias": {
+            "description": "Import path of that folder, such as @/components/ui.",
+            "type": "string",
+            "pattern": "^[^\\\\:\"\\r\\n]+$"
+        },
+        "css": {
+            "description": "The global stylesheet, which holds the theme, relative to the root.",
+            "type": "string"
+        },
+        "registry": {
+            "description": "Address of the registry.",
+            "type": "string",
+            "minLength": 1
+        },
+        "installed": {
+            "description": "The copied Components, by name. The command writes this.",
+            "type": "object",
+            "propertyNames": {
+                "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            "additionalProperties": {
+                "type": "object",
+                "properties": {
+                    "version": {
+                        "description": "The version of linen-ui the Component was copied for.",
+                        "type": "string"
+                    },
+                    "hash": {
+                        "description": "A hash of its files as they were copied.",
+                        "type": "string"
+                    },
+                    "nodes": {
+                        "description": "The Nodes of a Page document it draws.",
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "type": {
+                                    "description": "The Node type, such as Card.",
+                                    "type": "string",
+                                    "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+                                },
+                                "component": {
+                                    "description": "The React component that draws a Node of the type, such as CardModule. Left out, it is the one named like the type.",
+                                    "type": "string",
+                                    "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+                                },
+                                "definition": {
+                                    "description": "The name its Definition is exported under.",
+                                    "type": "string",
+                                    "pattern": "^[A-Za-z][A-Za-z0-9]*$"
+                                },
+                                "definitionFile": {
+                                    "description": "The file that exports it, without its extension.",
+                                    "type": "string",
+                                    "pattern": "^[A-Za-z][A-Za-z0-9-]*$"
+                                },
+                                "folder": {
+                                    "description": "The Component whose folder has that file. Left out, it is this one.",
+                                    "type": "string",
+                                    "pattern": "^[a-z][a-z0-9-]*$"
+                                }
+                            },
+                            "required": ["type", "definition", "definitionFile"]
+                        }
+                    },
+                    "needs": {
+                        "description": "The other Components its files import.",
+                        "type": "array",
+                        "items": {
+                            "type": "string",
+                            "pattern": "^[a-z][a-z0-9-]*$"
+                        }
+                    },
+                    "helper": {
+                        "description": "True when it stays out of the generated catalog.",
+                        "type": "boolean"
+                    }
+                },
+                "required": ["version", "hash", "nodes", "needs"]
+            }
+        },
+        "shared": {
+            "description": "In an app of a workspace: the folder of the shared package that holds the Components, relative to the app.",
+            "type": "string"
+        }
+    },
+    "required": ["framework", "typescript", "registry", "installed"]
+}

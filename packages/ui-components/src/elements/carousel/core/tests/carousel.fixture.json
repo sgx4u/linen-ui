@@ -1,0 +1,31 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            },
+            "loop": {
+                "type": "boolean",
+                "default": false
+            },
+            "perView": {
+                "type": "number",
+                "minimum": 1,
+                "default": 1
+            },
+            "autoPlay": {
+                "type": "number",
+                "minimum": 1000
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}
