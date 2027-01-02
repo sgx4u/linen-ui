@@ -1,0 +1,44 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "text": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "effect": {
+                "type": "string",
+                "enum": ["type", "fade", "rise", "drop", "blur", "zoom"],
+                "default": "rise"
+            },
+            "by": {
+                "type": "string",
+                "enum": ["character", "word"],
+                "default": "word"
+            },
+            "speed": {
+                "type": "number",
+                "minimum": 0,
+                "default": 60
+            },
+            "pause": {
+                "type": "number",
+                "minimum": 0,
+                "default": 2000
+            },
+            "loop": {
+                "type": "boolean",
+                "default": true
+            },
+            "paused": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": ["text"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "name": "@workspace/ui",
+    "private": true,
+    "exports": {
+        "./components/*": "./src/components/ui/*/index.ts",
+        "./catalog": "./src/components/ui/catalog.ts",
+        "./component-map": "./src/components/ui/components.ts"
+    },
+    "peerDependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "devDependencies": {
+        "@types/react": "^19.0.0",
+        "@types/react-dom": "^19.0.0",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "typescript": "^5.9.0"
+    }
+}

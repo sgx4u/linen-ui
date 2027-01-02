@@ -1,0 +1,21 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "json": {
+                "type": "string"
+            },
+            "label": {
+                "type": "string",
+                "default": "JSON"
+            },
+            "defaultExpandedDepth": {
+                "type": "number",
+                "default": 1
+            }
+        },
+        "required": ["json"],
+        "additionalProperties": false
+    }
+}

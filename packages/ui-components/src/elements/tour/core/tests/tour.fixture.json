@@ -1,0 +1,41 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "titles": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "contents": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "anchors": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "triggerLabel": {
+                "type": "string",
+                "default": "Start tour"
+            },
+            "defaultOpen": {
+                "type": "boolean",
+                "default": false
+            },
+            "defaultStep": {
+                "type": "integer",
+                "minimum": 0,
+                "default": 0
+            }
+        },
+        "required": ["titles", "anchors"],
+        "additionalProperties": false
+    }
+}

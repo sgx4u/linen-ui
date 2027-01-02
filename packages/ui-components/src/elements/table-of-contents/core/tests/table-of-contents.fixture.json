@@ -1,0 +1,28 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "links": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "hrefs": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "format": "uri-reference"
+                }
+            },
+            "offset": {
+                "type": "number",
+                "minimum": 0,
+                "default": 0
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

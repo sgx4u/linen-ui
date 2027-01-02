@@ -1,0 +1,41 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string",
+                "default": "Moving content"
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            },
+            "gap": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "speed": {
+                "type": "number",
+                "minimum": 1,
+                "default": 40
+            },
+            "reverse": {
+                "type": "boolean",
+                "default": false
+            },
+            "fade": {
+                "type": "boolean",
+                "default": true
+            },
+            "paused": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

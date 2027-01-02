@@ -1,0 +1,22 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string" },
+            "follow": { "type": "boolean", "default": true },
+            "height": { "type": "number", "minimum": 1 },
+            "buttonLabel": {
+                "type": "string",
+                "default": "Scroll to the end"
+            },
+            "scrollbarGap": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string", "default": "Chat" },
+            "messagesLabel": { "type": "string", "default": "Messages" },
+            "title": { "type": "string" },
+            "height": { "type": "number", "minimum": 1 },
+            "busy": { "type": "boolean", "default": false },
+            "action": { "type": "string", "format": "uri-reference" },
+            "placeholder": { "type": "string" }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

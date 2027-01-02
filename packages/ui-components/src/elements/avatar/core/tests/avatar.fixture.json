@@ -1,0 +1,37 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "name": {
+                "type": "string"
+            },
+            "src": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "radius": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "2xl",
+                    "3xl",
+                    "4xl",
+                    "full"
+                ],
+                "default": "full"
+            }
+        },
+        "required": ["name"],
+        "additionalProperties": false
+    }
+}

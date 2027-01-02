@@ -1,0 +1,49 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": {
+                "type": "string"
+            },
+            "triggerLabel": {
+                "type": "string",
+                "default": "Open"
+            },
+            "width": {
+                "type": "number",
+                "minimum": 1,
+                "default": 384
+            },
+            "height": {
+                "type": "number",
+                "minimum": 1,
+                "default": 288
+            },
+            "defaultOpen": {
+                "type": "boolean",
+                "default": false
+            },
+            "defaultMinimized": {
+                "type": "boolean",
+                "default": false
+            },
+            "minWidth": {
+                "type": "number",
+                "minimum": 1,
+                "default": 240
+            },
+            "minHeight": {
+                "type": "number",
+                "minimum": 1,
+                "default": 160
+            },
+            "resizable": {
+                "type": "boolean",
+                "default": true
+            }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+    }
+}

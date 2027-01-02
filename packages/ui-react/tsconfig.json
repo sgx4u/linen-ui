@@ -1,0 +1,17 @@
+{
+    "extends": ["@repo/tsconfig/library.json", "@repo/tsconfig/react.json"],
+    "compilerOptions": {
+        "outDir": "dist",
+        "noEmit": true,
+        "paths": {
+            "linen-ui": ["../ui-core/src/index.ts"],
+            "linen-ui/react": ["./src/index.ts"],
+            "linen-ui/effects/*": ["../ui-core/src/effects/*.ts"],
+            "linen-ui/agent": ["../ui-core/src/agent/index.ts"],
+            "linen-ui/behaviors": ["../ui-core/src/behaviors/index.ts"],
+            "linen-ui/definitions": ["../ui-core/src/definitions/index.ts"],
+            "linen-ui/page": ["../ui-core/src/page/index.ts"]
+        }
+    },
+    "include": ["src/**/*.ts", "src/**/*.tsx", "*.config.ts"]
+}

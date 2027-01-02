@@ -1,0 +1,26 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string" },
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            },
+            "defaultValue": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100,
+                "default": 50
+            },
+            "name": { "type": "string" },
+            "disabled": { "type": "boolean", "default": false },
+            "beforeLabel": { "type": "string" },
+            "afterLabel": { "type": "string" }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

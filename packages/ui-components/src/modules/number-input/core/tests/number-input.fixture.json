@@ -1,0 +1,68 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "name": {
+                "type": "string"
+            },
+            "placeholder": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "number"
+            },
+            "min": {
+                "type": "number"
+            },
+            "max": {
+                "type": "number"
+            },
+            "step": {
+                "type": "number",
+                "default": 1
+            },
+            "largeStep": {
+                "type": "number"
+            },
+            "locale": {
+                "type": "string",
+                "format": "locale",
+                "default": "en"
+            },
+            "controls": {
+                "type": "string",
+                "enum": ["stacked", "split", "none"],
+                "default": "stacked"
+            },
+            "required": {
+                "type": "boolean",
+                "default": false
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["outline", "filled", "ghost", "border"],
+                "default": "outline"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "state": {
+                "type": "string",
+                "enum": ["none", "success", "warn", "danger"],
+                "default": "none"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

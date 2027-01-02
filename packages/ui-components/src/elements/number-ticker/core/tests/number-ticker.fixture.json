@@ -1,0 +1,21 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "value": {
+                "type": "number"
+            },
+            "from": {
+                "type": "number"
+            },
+            "locale": {
+                "type": "string",
+                "format": "locale",
+                "default": "en"
+            }
+        },
+        "required": ["value"],
+        "additionalProperties": false
+    }
+}

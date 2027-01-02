@@ -1,0 +1,31 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "text": {
+                "type": "string"
+            },
+            "as": {
+                "type": "string",
+                "enum": [
+                    "bold",
+                    "italic",
+                    "underline",
+                    "strikethrough",
+                    "strong",
+                    "mark",
+                    "small",
+                    "subscript",
+                    "superscript",
+                    "delete",
+                    "insert",
+                    "emphasis"
+                ],
+                "default": "bold"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

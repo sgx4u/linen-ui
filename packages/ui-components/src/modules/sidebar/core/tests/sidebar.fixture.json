@@ -1,0 +1,43 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string", "default": "Sidebar" },
+            "title": { "type": "string" },
+            "links": { "type": "array", "items": { "type": "string" } },
+            "hrefs": {
+                "type": "array",
+                "items": { "type": "string", "format": "uri-reference" }
+            },
+            "current": { "type": "string" },
+            "defaultOpen": { "type": "boolean", "default": true },
+            "shortcut": {
+                "type": "string",
+                "format": "shortcut",
+                "default": "mod+b"
+            },
+            "breakpoint": { "type": "number", "minimum": 0, "default": 768 },
+            "width": { "type": "string", "default": "16rem" },
+            "collapsedWidth": { "type": "string", "default": "3rem" },
+            "side": {
+                "type": "string",
+                "enum": ["start", "end"],
+                "default": "start"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["sidebar", "floating", "inset"],
+                "default": "sidebar"
+            },
+            "collapsible": {
+                "type": "string",
+                "enum": ["offcanvas", "icon", "none"],
+                "default": "offcanvas"
+            },
+            "closeLabel": { "type": "string", "default": "Close" }
+        },
+        "required": ["links"],
+        "additionalProperties": false
+    }
+}

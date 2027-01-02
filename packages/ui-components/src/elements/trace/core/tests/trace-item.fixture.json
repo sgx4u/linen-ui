@@ -1,0 +1,20 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "status": {
+                "type": "string",
+                "enum": ["done", "running", "error", "pending"],
+                "default": "done"
+            },
+            "href": { "type": "string", "format": "uri-reference" },
+            "defaultOpen": { "type": "boolean", "default": false },
+            "openWhileRunning": { "type": "boolean", "default": false }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+    }
+}

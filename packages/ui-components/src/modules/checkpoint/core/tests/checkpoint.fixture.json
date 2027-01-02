@@ -1,0 +1,20 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string", "default": "Checkpoint" },
+            "description": { "type": "string" },
+            "restoreLabel": { "type": "string", "default": "Restore" },
+            "confirm": { "type": "boolean", "default": false },
+            "question": {
+                "type": "string",
+                "default": "Later messages are removed."
+            },
+            "cancelLabel": { "type": "string", "default": "Cancel" },
+            "current": { "type": "boolean", "default": false }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

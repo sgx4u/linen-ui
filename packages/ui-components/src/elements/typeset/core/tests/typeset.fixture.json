@@ -1,0 +1,25 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "leading": {
+                "type": "string",
+                "enum": ["tight", "normal", "loose"],
+                "default": "normal"
+            },
+            "flow": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

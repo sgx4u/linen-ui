@@ -1,0 +1,26 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "title": {
+                "type": "string"
+            },
+            "description": {
+                "type": "string"
+            },
+            "status": {
+                "type": "string",
+                "enum": ["neutral", "info", "success", "warn", "danger"],
+                "default": "neutral"
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["outline", "tinted", "bar"],
+                "default": "outline"
+            }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+    }
+}

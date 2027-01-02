@@ -1,0 +1,33 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string" },
+            "orientation": {
+                "type": "string",
+                "enum": ["vertical", "horizontal", "both"],
+                "default": "vertical"
+            },
+            "fadeColor": {
+                "type": "string",
+                "enum": [
+                    "background",
+                    "background-light",
+                    "muted-light",
+                    "muted",
+                    "card"
+                ],
+                "default": "background"
+            },
+            "fadeSize": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "height": { "type": "number", "minimum": 1 }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

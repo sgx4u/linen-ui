@@ -1,0 +1,21 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "momentum": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "default": 0.5
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["vertical", "horizontal", "both"],
+                "default": "both"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

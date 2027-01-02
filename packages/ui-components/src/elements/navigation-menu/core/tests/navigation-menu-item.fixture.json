@@ -1,0 +1,18 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string" },
+            "href": { "type": "string", "format": "uri-reference" },
+            "active": { "type": "boolean", "default": false },
+            "width": {
+                "type": "string",
+                "enum": ["auto", "menu", "screen"],
+                "default": "auto"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

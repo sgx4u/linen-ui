@@ -1,0 +1,28 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "date": {
+                "type": "string",
+                "format": "date-time"
+            },
+            "textStyle": {
+                "type": "string",
+                "enum": ["long", "short", "narrow"],
+                "default": "long"
+            },
+            "locale": {
+                "type": "string",
+                "format": "locale",
+                "default": "en"
+            },
+            "tooltip": {
+                "type": "boolean",
+                "default": true
+            }
+        },
+        "required": ["date"],
+        "additionalProperties": false
+    }
+}

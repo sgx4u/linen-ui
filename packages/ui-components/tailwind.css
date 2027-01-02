@@ -1,0 +1,8 @@
+/*
+ * For the Tailwind CSS extension of an editor alone: it finds this stylesheet
+ * and uses it for every file in this folder. The build does not read it.
+ *
+ * The settings of the workspace name a stylesheet too, but the extension does
+ * not read that setting when the editor has more than one folder open.
+ */
+@import "../ui-core/styles/globals.css";

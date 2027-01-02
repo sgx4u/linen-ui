@@ -1,0 +1,40 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "kind": {
+                "type": "string",
+                "enum": [
+                    "tool",
+                    "reasoning",
+                    "steps",
+                    "plan",
+                    "queue",
+                    "task",
+                    "sources",
+                    "subagent",
+                    "terminal",
+                    "stack-trace"
+                ],
+                "default": "tool"
+            },
+            "title": { "type": "string" },
+            "status": {
+                "type": "string",
+                "enum": ["done", "running", "error"],
+                "default": "done"
+            },
+            "input": { "type": "string" },
+            "output": { "type": "string" },
+            "items": { "type": "array", "items": { "type": "string" } },
+            "completed": { "type": "integer", "minimum": 0 },
+            "urls": {
+                "type": "array",
+                "items": { "type": "string", "format": "uri-reference" }
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

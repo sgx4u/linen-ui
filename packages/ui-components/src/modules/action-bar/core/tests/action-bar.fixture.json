@@ -1,0 +1,16 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": { "type": "string" },
+            "side": {
+                "type": "string",
+                "enum": ["bottom", "top"],
+                "default": "bottom"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

@@ -1,0 +1,253 @@
+{
+    "name": "linen-ui",
+    "version": "1.2.0",
+    "description": "UI library for people and AI agents: a framework-free core, plus a React entry at linen-ui/react.",
+    "keywords": [
+        "linen-ui",
+        "sgx4u",
+        "ui",
+        "react",
+        "components",
+        "ai-agents"
+    ],
+    "license": "MIT",
+    "author": "Subhajit Ghosh",
+    "homepage": "https://github.com/sgx4u/linen-ui#readme",
+    "bugs": "https://github.com/sgx4u/linen-ui/issues",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/sgx4u/linen-ui.git",
+        "directory": "packages/linen-ui"
+    },
+    "type": "module",
+    "bin": {
+        "linen-ui": "./dist/cli/cli.mjs"
+    },
+    "sideEffects": false,
+    "engines": {
+        "node": "^22.22.1 || ^24.11.0 || >=26"
+    },
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.cts",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./dist/index.d.ts",
+                "default": "./dist/index.js"
+            },
+            "require": {
+                "types": "./dist/index.d.cts",
+                "default": "./dist/index.cjs"
+            }
+        },
+        "./behaviors": {
+            "import": {
+                "types": "./dist/behaviors.d.ts",
+                "default": "./dist/behaviors.js"
+            },
+            "require": {
+                "types": "./dist/behaviors.d.cts",
+                "default": "./dist/behaviors.cjs"
+            }
+        },
+        "./definitions": {
+            "import": {
+                "types": "./dist/definitions.d.ts",
+                "default": "./dist/definitions.js"
+            },
+            "require": {
+                "types": "./dist/definitions.d.cts",
+                "default": "./dist/definitions.cjs"
+            }
+        },
+        "./page": {
+            "import": {
+                "types": "./dist/page.d.ts",
+                "default": "./dist/page.js"
+            },
+            "require": {
+                "types": "./dist/page.d.cts",
+                "default": "./dist/page.cjs"
+            }
+        },
+        "./agent": {
+            "import": {
+                "types": "./dist/agent.d.ts",
+                "default": "./dist/agent.js"
+            },
+            "require": {
+                "types": "./dist/agent.d.cts",
+                "default": "./dist/agent.cjs"
+            }
+        },
+        "./react": {
+            "import": {
+                "types": "./dist/react.d.ts",
+                "default": "./dist/react.js"
+            },
+            "require": {
+                "types": "./dist/react.d.cts",
+                "default": "./dist/react.cjs"
+            }
+        },
+        "./effects/beam": {
+            "import": {
+                "types": "./dist/effects/beam.d.ts",
+                "default": "./dist/effects/beam.js"
+            },
+            "require": {
+                "types": "./dist/effects/beam.d.cts",
+                "default": "./dist/effects/beam.cjs"
+            }
+        },
+        "./effects/bounce": {
+            "import": {
+                "types": "./dist/effects/bounce.d.ts",
+                "default": "./dist/effects/bounce.js"
+            },
+            "require": {
+                "types": "./dist/effects/bounce.d.cts",
+                "default": "./dist/effects/bounce.cjs"
+            }
+        },
+        "./effects/confetti": {
+            "import": {
+                "types": "./dist/effects/confetti.d.ts",
+                "default": "./dist/effects/confetti.js"
+            },
+            "require": {
+                "types": "./dist/effects/confetti.d.cts",
+                "default": "./dist/effects/confetti.cjs"
+            }
+        },
+        "./effects/glow": {
+            "import": {
+                "types": "./dist/effects/glow.d.ts",
+                "default": "./dist/effects/glow.js"
+            },
+            "require": {
+                "types": "./dist/effects/glow.d.cts",
+                "default": "./dist/effects/glow.cjs"
+            }
+        },
+        "./effects/magnet": {
+            "import": {
+                "types": "./dist/effects/magnet.d.ts",
+                "default": "./dist/effects/magnet.js"
+            },
+            "require": {
+                "types": "./dist/effects/magnet.d.cts",
+                "default": "./dist/effects/magnet.cjs"
+            }
+        },
+        "./effects/ripple": {
+            "import": {
+                "types": "./dist/effects/ripple.d.ts",
+                "default": "./dist/effects/ripple.js"
+            },
+            "require": {
+                "types": "./dist/effects/ripple.d.cts",
+                "default": "./dist/effects/ripple.cjs"
+            }
+        },
+        "./effects/shine": {
+            "import": {
+                "types": "./dist/effects/shine.d.ts",
+                "default": "./dist/effects/shine.js"
+            },
+            "require": {
+                "types": "./dist/effects/shine.d.cts",
+                "default": "./dist/effects/shine.cjs"
+            }
+        },
+        "./effects/spotlight": {
+            "import": {
+                "types": "./dist/effects/spotlight.d.ts",
+                "default": "./dist/effects/spotlight.js"
+            },
+            "require": {
+                "types": "./dist/effects/spotlight.d.cts",
+                "default": "./dist/effects/spotlight.cjs"
+            }
+        },
+        "./effects/squish": {
+            "import": {
+                "types": "./dist/effects/squish.d.ts",
+                "default": "./dist/effects/squish.js"
+            },
+            "require": {
+                "types": "./dist/effects/squish.d.cts",
+                "default": "./dist/effects/squish.cjs"
+            }
+        },
+        "./effects/stagger": {
+            "import": {
+                "types": "./dist/effects/stagger.d.ts",
+                "default": "./dist/effects/stagger.js"
+            },
+            "require": {
+                "types": "./dist/effects/stagger.d.cts",
+                "default": "./dist/effects/stagger.cjs"
+            }
+        },
+        "./effects/tilt": {
+            "import": {
+                "types": "./dist/effects/tilt.d.ts",
+                "default": "./dist/effects/tilt.js"
+            },
+            "require": {
+                "types": "./dist/effects/tilt.d.cts",
+                "default": "./dist/effects/tilt.cjs"
+            }
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist",
+        "!dist/**/*.d.ts.map",
+        "!dist/**/*.d.cts.map",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsdown && node scripts/copy-files.mjs",
+        "dev": "tsdown --watch --on-success \"node scripts/copy-files.mjs\"",
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint . --max-warnings 0",
+        "test": "node --test exports.test.mjs entry-graph.test.mjs scripts/copy-files.test.mjs",
+        "check:package": "publint && attw --pack . --profile node16 && size-limit --config ./size-limit.config.js"
+    },
+    "dependencies": {
+        "@sgx4u/code": "catalog:",
+        "@sgx4u/json": "catalog:",
+        "@sgx4u/object": "catalog:"
+    },
+    "devDependencies": {
+        "@arethetypeswrong/cli": "catalog:",
+        "@linen-ui/core": "workspace:*",
+        "@repo/eslint-config": "workspace:*",
+        "@repo/tsconfig": "workspace:*",
+        "@size-limit/preset-small-lib": "catalog:",
+        "@types/react": "catalog:",
+        "@types/react-dom": "catalog:",
+        "eslint": "catalog:",
+        "publint": "catalog:",
+        "react": "catalog:",
+        "react-dom": "catalog:",
+        "size-limit": "catalog:",
+        "tsdown": "catalog:",
+        "typescript": "catalog:"
+    },
+    "peerDependencies": {
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0"
+    },
+    "peerDependenciesMeta": {
+        "react": {
+            "optional": true
+        },
+        "react-dom": {
+            "optional": true
+        }
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "options": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "defaultValue": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "default": []
+            },
+            "multiple": {
+                "type": "boolean",
+                "default": false
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "orientation": {
+                "type": "string",
+                "enum": ["horizontal", "vertical"],
+                "default": "horizontal"
+            },
+            "variant": {
+                "type": "string",
+                "enum": [
+                    "ghost",
+                    "outline",
+                    "primary-ghost",
+                    "primary-light",
+                    "primary-outline",
+                    "secondary-ghost",
+                    "secondary-light",
+                    "secondary-outline",
+                    "success-ghost",
+                    "success-light",
+                    "success-outline",
+                    "warn-ghost",
+                    "warn-light",
+                    "warn-outline",
+                    "danger-ghost",
+                    "danger-light",
+                    "danger-outline",
+                    "muted-ghost",
+                    "muted-light",
+                    "muted-outline"
+                ],
+                "default": "outline"
+            },
+            "size": {
+                "type": "string",
+                "enum": [
+                    "xs",
+                    "sm",
+                    "md",
+                    "lg",
+                    "xl",
+                    "icon-xs",
+                    "icon-sm",
+                    "icon",
+                    "icon-lg",
+                    "icon-xl"
+                ],
+                "default": "md"
+            }
+        },
+        "required": ["label", "options"],
+        "additionalProperties": false
+    }
+}

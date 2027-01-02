@@ -1,0 +1,64 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "paths": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "name": {
+                "type": "string"
+            },
+            "placeholder": {
+                "type": "string",
+                "default": "Choose"
+            },
+            "defaultValue": {
+                "type": "string"
+            },
+            "multiple": {
+                "type": "boolean",
+                "default": false
+            },
+            "leafOnly": {
+                "type": "boolean",
+                "default": false
+            },
+            "searchable": {
+                "type": "boolean",
+                "default": false
+            },
+            "required": {
+                "type": "boolean",
+                "default": false
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["outline", "filled", "ghost", "border"],
+                "default": "outline"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            },
+            "state": {
+                "type": "string",
+                "enum": ["none", "success", "warn", "danger"],
+                "default": "none"
+            }
+        },
+        "required": ["label", "paths"],
+        "additionalProperties": false
+    }
+}

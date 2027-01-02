@@ -1,0 +1,28 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "keys": {
+                "type": "string",
+                "format": "shortcut"
+            },
+            "allowInFields": {
+                "type": "boolean",
+                "default": false
+            },
+            "variant": {
+                "type": "string",
+                "enum": ["plain", "filled"],
+                "default": "plain"
+            },
+            "size": {
+                "type": "string",
+                "enum": ["sm", "md", "lg"],
+                "default": "md"
+            }
+        },
+        "required": ["keys"],
+        "additionalProperties": false
+    }
+}

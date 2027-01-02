@@ -1,0 +1,36 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "values": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "kind": {
+                "type": "string",
+                "enum": ["line", "area", "bar"],
+                "default": "line"
+            },
+            "showLast": {
+                "type": "boolean",
+                "default": false
+            },
+            "showHigh": {
+                "type": "boolean",
+                "default": false
+            },
+            "showLow": {
+                "type": "boolean",
+                "default": false
+            }
+        },
+        "required": ["label", "values"],
+        "additionalProperties": false
+    }
+}

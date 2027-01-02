@@ -1,0 +1,82 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "titles": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "starts": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "ends": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                }
+            },
+            "colors": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "enum": [
+                        "primary",
+                        "secondary",
+                        "success",
+                        "warn",
+                        "danger",
+                        "muted"
+                    ]
+                }
+            },
+            "hrefs": {
+                "type": "array",
+                "items": {
+                    "type": "string",
+                    "format": "uri-reference"
+                }
+            },
+            "label": {
+                "type": "string",
+                "default": "Events"
+            },
+            "defaultView": {
+                "type": "string",
+                "enum": ["month", "week", "day", "agenda"],
+                "default": "month"
+            },
+            "defaultDate": {
+                "type": "string",
+                "format": "date"
+            },
+            "timeZone": {
+                "type": "string",
+                "format": "time-zone"
+            },
+            "locale": {
+                "type": "string",
+                "format": "locale",
+                "default": "en"
+            },
+            "weekStart": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 7,
+                "default": 1
+            },
+            "maxEvents": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 3
+            }
+        },
+        "required": ["titles", "starts"],
+        "additionalProperties": false
+    }
+}

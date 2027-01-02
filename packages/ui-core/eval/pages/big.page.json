@@ -1,0 +1,5376 @@
+{
+    "root": "n1",
+    "nodes": {
+        "n1": {
+            "id": "n1",
+            "type": "Container",
+            "props": {
+                "size": "desktop"
+            },
+            "children": ["a1"]
+        },
+        "a1": {
+            "id": "a1",
+            "type": "Stack",
+            "props": {
+                "gap": "xl",
+                "direction": "column",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": [
+                "a2",
+                "a5",
+                "a68",
+                "a131",
+                "a194",
+                "a257",
+                "a320",
+                "a383",
+                "a446",
+                "a509",
+                "a510"
+            ]
+        },
+        "a2": {
+            "id": "a2",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "justify": "between",
+                "align": "center",
+                "gap": "md"
+            },
+            "children": ["a3", "a4"]
+        },
+        "a3": {
+            "id": "a3",
+            "type": "Text",
+            "props": {
+                "text": "Summit Gear catalogue",
+                "as": "h1",
+                "variant": "display"
+            },
+            "children": []
+        },
+        "a4": {
+            "id": "a4",
+            "type": "Button",
+            "props": {
+                "label": "View cart",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a5": {
+            "id": "a5",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a6", "a7"]
+        },
+        "a6": {
+            "id": "a6",
+            "type": "Text",
+            "props": {
+                "text": "Tents",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a7": {
+            "id": "a7",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a8",
+                "a14",
+                "a20",
+                "a26",
+                "a32",
+                "a38",
+                "a44",
+                "a50",
+                "a56",
+                "a62"
+            ]
+        },
+        "a8": {
+            "id": "a8",
+            "type": "Card",
+            "props": {
+                "title": "Alpine tent",
+                "description": "Alpine series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a9", "a10", "a11"]
+        },
+        "a9": {
+            "id": "a9",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a10": {
+            "id": "a10",
+            "type": "Text",
+            "props": {
+                "text": "$40",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a11": {
+            "id": "a11",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a12", "a13"]
+        },
+        "a12": {
+            "id": "a12",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a13": {
+            "id": "a13",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a14": {
+            "id": "a14",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp tent",
+                "description": "Basecamp series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a15", "a16", "a17"]
+        },
+        "a15": {
+            "id": "a15",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a16": {
+            "id": "a16",
+            "type": "Text",
+            "props": {
+                "text": "$47",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a17": {
+            "id": "a17",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a18", "a19"]
+        },
+        "a18": {
+            "id": "a18",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a19": {
+            "id": "a19",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a20": {
+            "id": "a20",
+            "type": "Card",
+            "props": {
+                "title": "Cascade tent",
+                "description": "Cascade series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a21", "a22", "a23"]
+        },
+        "a21": {
+            "id": "a21",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a22": {
+            "id": "a22",
+            "type": "Text",
+            "props": {
+                "text": "$54",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a23": {
+            "id": "a23",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a24", "a25"]
+        },
+        "a24": {
+            "id": "a24",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a25": {
+            "id": "a25",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a26": {
+            "id": "a26",
+            "type": "Card",
+            "props": {
+                "title": "Dune tent",
+                "description": "Dune series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a27", "a28", "a29"]
+        },
+        "a27": {
+            "id": "a27",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a28": {
+            "id": "a28",
+            "type": "Text",
+            "props": {
+                "text": "$61",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a29": {
+            "id": "a29",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a30", "a31"]
+        },
+        "a30": {
+            "id": "a30",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a31": {
+            "id": "a31",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a32": {
+            "id": "a32",
+            "type": "Card",
+            "props": {
+                "title": "Everest tent",
+                "description": "Everest series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a33", "a34", "a35"]
+        },
+        "a33": {
+            "id": "a33",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a34": {
+            "id": "a34",
+            "type": "Text",
+            "props": {
+                "text": "$68",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a35": {
+            "id": "a35",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a36", "a37"]
+        },
+        "a36": {
+            "id": "a36",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a37": {
+            "id": "a37",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a38": {
+            "id": "a38",
+            "type": "Card",
+            "props": {
+                "title": "Fjord tent",
+                "description": "Fjord series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a39", "a40", "a41"]
+        },
+        "a39": {
+            "id": "a39",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a40": {
+            "id": "a40",
+            "type": "Text",
+            "props": {
+                "text": "$75",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a41": {
+            "id": "a41",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a42", "a43"]
+        },
+        "a42": {
+            "id": "a42",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a43": {
+            "id": "a43",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a44": {
+            "id": "a44",
+            "type": "Card",
+            "props": {
+                "title": "Glacier tent",
+                "description": "Glacier series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a45", "a46", "a47"]
+        },
+        "a45": {
+            "id": "a45",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a46": {
+            "id": "a46",
+            "type": "Text",
+            "props": {
+                "text": "$82",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a47": {
+            "id": "a47",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a48", "a49"]
+        },
+        "a48": {
+            "id": "a48",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a49": {
+            "id": "a49",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a50": {
+            "id": "a50",
+            "type": "Card",
+            "props": {
+                "title": "Horizon tent",
+                "description": "Horizon series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a51", "a52", "a53"]
+        },
+        "a51": {
+            "id": "a51",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a52": {
+            "id": "a52",
+            "type": "Text",
+            "props": {
+                "text": "$89",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a53": {
+            "id": "a53",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a54", "a55"]
+        },
+        "a54": {
+            "id": "a54",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a55": {
+            "id": "a55",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a56": {
+            "id": "a56",
+            "type": "Card",
+            "props": {
+                "title": "Icefall tent",
+                "description": "Icefall series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a57", "a58", "a59"]
+        },
+        "a57": {
+            "id": "a57",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a58": {
+            "id": "a58",
+            "type": "Text",
+            "props": {
+                "text": "$96",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a59": {
+            "id": "a59",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a60", "a61"]
+        },
+        "a60": {
+            "id": "a60",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a61": {
+            "id": "a61",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a62": {
+            "id": "a62",
+            "type": "Card",
+            "props": {
+                "title": "Juniper tent",
+                "description": "Juniper series tent for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a63", "a64", "a65"]
+        },
+        "a63": {
+            "id": "a63",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a64": {
+            "id": "a64",
+            "type": "Text",
+            "props": {
+                "text": "$103",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a65": {
+            "id": "a65",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a66", "a67"]
+        },
+        "a66": {
+            "id": "a66",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a67": {
+            "id": "a67",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a68": {
+            "id": "a68",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a69", "a70"]
+        },
+        "a69": {
+            "id": "a69",
+            "type": "Text",
+            "props": {
+                "text": "Sleeping bags",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a70": {
+            "id": "a70",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a71",
+                "a77",
+                "a83",
+                "a89",
+                "a95",
+                "a101",
+                "a107",
+                "a113",
+                "a119",
+                "a125"
+            ]
+        },
+        "a71": {
+            "id": "a71",
+            "type": "Card",
+            "props": {
+                "title": "Alpine sleeping bag",
+                "description": "Alpine series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a72", "a73", "a74"]
+        },
+        "a72": {
+            "id": "a72",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a73": {
+            "id": "a73",
+            "type": "Text",
+            "props": {
+                "text": "$55",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a74": {
+            "id": "a74",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a75", "a76"]
+        },
+        "a75": {
+            "id": "a75",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a76": {
+            "id": "a76",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a77": {
+            "id": "a77",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp sleeping bag",
+                "description": "Basecamp series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a78", "a79", "a80"]
+        },
+        "a78": {
+            "id": "a78",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a79": {
+            "id": "a79",
+            "type": "Text",
+            "props": {
+                "text": "$62",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a80": {
+            "id": "a80",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a81", "a82"]
+        },
+        "a81": {
+            "id": "a81",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a82": {
+            "id": "a82",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a83": {
+            "id": "a83",
+            "type": "Card",
+            "props": {
+                "title": "Cascade sleeping bag",
+                "description": "Cascade series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a84", "a85", "a86"]
+        },
+        "a84": {
+            "id": "a84",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a85": {
+            "id": "a85",
+            "type": "Text",
+            "props": {
+                "text": "$69",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a86": {
+            "id": "a86",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a87", "a88"]
+        },
+        "a87": {
+            "id": "a87",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a88": {
+            "id": "a88",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a89": {
+            "id": "a89",
+            "type": "Card",
+            "props": {
+                "title": "Dune sleeping bag",
+                "description": "Dune series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a90", "a91", "a92"]
+        },
+        "a90": {
+            "id": "a90",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a91": {
+            "id": "a91",
+            "type": "Text",
+            "props": {
+                "text": "$76",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a92": {
+            "id": "a92",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a93", "a94"]
+        },
+        "a93": {
+            "id": "a93",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a94": {
+            "id": "a94",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a95": {
+            "id": "a95",
+            "type": "Card",
+            "props": {
+                "title": "Everest sleeping bag",
+                "description": "Everest series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a96", "a97", "a98"]
+        },
+        "a96": {
+            "id": "a96",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a97": {
+            "id": "a97",
+            "type": "Text",
+            "props": {
+                "text": "$83",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a98": {
+            "id": "a98",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a99", "a100"]
+        },
+        "a99": {
+            "id": "a99",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a100": {
+            "id": "a100",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a101": {
+            "id": "a101",
+            "type": "Card",
+            "props": {
+                "title": "Fjord sleeping bag",
+                "description": "Fjord series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a102", "a103", "a104"]
+        },
+        "a102": {
+            "id": "a102",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a103": {
+            "id": "a103",
+            "type": "Text",
+            "props": {
+                "text": "$90",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a104": {
+            "id": "a104",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a105", "a106"]
+        },
+        "a105": {
+            "id": "a105",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a106": {
+            "id": "a106",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a107": {
+            "id": "a107",
+            "type": "Card",
+            "props": {
+                "title": "Glacier sleeping bag",
+                "description": "Glacier series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a108", "a109", "a110"]
+        },
+        "a108": {
+            "id": "a108",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a109": {
+            "id": "a109",
+            "type": "Text",
+            "props": {
+                "text": "$97",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a110": {
+            "id": "a110",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a111", "a112"]
+        },
+        "a111": {
+            "id": "a111",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a112": {
+            "id": "a112",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a113": {
+            "id": "a113",
+            "type": "Card",
+            "props": {
+                "title": "Horizon sleeping bag",
+                "description": "Horizon series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a114", "a115", "a116"]
+        },
+        "a114": {
+            "id": "a114",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a115": {
+            "id": "a115",
+            "type": "Text",
+            "props": {
+                "text": "$104",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a116": {
+            "id": "a116",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a117", "a118"]
+        },
+        "a117": {
+            "id": "a117",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a118": {
+            "id": "a118",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a119": {
+            "id": "a119",
+            "type": "Card",
+            "props": {
+                "title": "Icefall sleeping bag",
+                "description": "Icefall series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a120", "a121", "a122"]
+        },
+        "a120": {
+            "id": "a120",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a121": {
+            "id": "a121",
+            "type": "Text",
+            "props": {
+                "text": "$111",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a122": {
+            "id": "a122",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a123", "a124"]
+        },
+        "a123": {
+            "id": "a123",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a124": {
+            "id": "a124",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a125": {
+            "id": "a125",
+            "type": "Card",
+            "props": {
+                "title": "Juniper sleeping bag",
+                "description": "Juniper series sleeping bag for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a126", "a127", "a128"]
+        },
+        "a126": {
+            "id": "a126",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a127": {
+            "id": "a127",
+            "type": "Text",
+            "props": {
+                "text": "$118",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a128": {
+            "id": "a128",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a129", "a130"]
+        },
+        "a129": {
+            "id": "a129",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a130": {
+            "id": "a130",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a131": {
+            "id": "a131",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a132", "a133"]
+        },
+        "a132": {
+            "id": "a132",
+            "type": "Text",
+            "props": {
+                "text": "Backpacks",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a133": {
+            "id": "a133",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a134",
+                "a140",
+                "a146",
+                "a152",
+                "a158",
+                "a164",
+                "a170",
+                "a176",
+                "a182",
+                "a188"
+            ]
+        },
+        "a134": {
+            "id": "a134",
+            "type": "Card",
+            "props": {
+                "title": "Alpine backpack",
+                "description": "Alpine series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a135", "a136", "a137"]
+        },
+        "a135": {
+            "id": "a135",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a136": {
+            "id": "a136",
+            "type": "Text",
+            "props": {
+                "text": "$70",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a137": {
+            "id": "a137",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a138", "a139"]
+        },
+        "a138": {
+            "id": "a138",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a139": {
+            "id": "a139",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a140": {
+            "id": "a140",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp backpack",
+                "description": "Basecamp series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a141", "a142", "a143"]
+        },
+        "a141": {
+            "id": "a141",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a142": {
+            "id": "a142",
+            "type": "Text",
+            "props": {
+                "text": "$77",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a143": {
+            "id": "a143",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a144", "a145"]
+        },
+        "a144": {
+            "id": "a144",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a145": {
+            "id": "a145",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a146": {
+            "id": "a146",
+            "type": "Card",
+            "props": {
+                "title": "Cascade backpack",
+                "description": "Cascade series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a147", "a148", "a149"]
+        },
+        "a147": {
+            "id": "a147",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a148": {
+            "id": "a148",
+            "type": "Text",
+            "props": {
+                "text": "$84",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a149": {
+            "id": "a149",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a150", "a151"]
+        },
+        "a150": {
+            "id": "a150",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a151": {
+            "id": "a151",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a152": {
+            "id": "a152",
+            "type": "Card",
+            "props": {
+                "title": "Dune backpack",
+                "description": "Dune series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a153", "a154", "a155"]
+        },
+        "a153": {
+            "id": "a153",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a154": {
+            "id": "a154",
+            "type": "Text",
+            "props": {
+                "text": "$91",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a155": {
+            "id": "a155",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a156", "a157"]
+        },
+        "a156": {
+            "id": "a156",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a157": {
+            "id": "a157",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a158": {
+            "id": "a158",
+            "type": "Card",
+            "props": {
+                "title": "Everest backpack",
+                "description": "Everest series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a159", "a160", "a161"]
+        },
+        "a159": {
+            "id": "a159",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a160": {
+            "id": "a160",
+            "type": "Text",
+            "props": {
+                "text": "$98",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a161": {
+            "id": "a161",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a162", "a163"]
+        },
+        "a162": {
+            "id": "a162",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a163": {
+            "id": "a163",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a164": {
+            "id": "a164",
+            "type": "Card",
+            "props": {
+                "title": "Fjord backpack",
+                "description": "Fjord series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a165", "a166", "a167"]
+        },
+        "a165": {
+            "id": "a165",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a166": {
+            "id": "a166",
+            "type": "Text",
+            "props": {
+                "text": "$105",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a167": {
+            "id": "a167",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a168", "a169"]
+        },
+        "a168": {
+            "id": "a168",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a169": {
+            "id": "a169",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a170": {
+            "id": "a170",
+            "type": "Card",
+            "props": {
+                "title": "Glacier backpack",
+                "description": "Glacier series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a171", "a172", "a173"]
+        },
+        "a171": {
+            "id": "a171",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a172": {
+            "id": "a172",
+            "type": "Text",
+            "props": {
+                "text": "$112",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a173": {
+            "id": "a173",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a174", "a175"]
+        },
+        "a174": {
+            "id": "a174",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a175": {
+            "id": "a175",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a176": {
+            "id": "a176",
+            "type": "Card",
+            "props": {
+                "title": "Horizon backpack",
+                "description": "Horizon series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a177", "a178", "a179"]
+        },
+        "a177": {
+            "id": "a177",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a178": {
+            "id": "a178",
+            "type": "Text",
+            "props": {
+                "text": "$119",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a179": {
+            "id": "a179",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a180", "a181"]
+        },
+        "a180": {
+            "id": "a180",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a181": {
+            "id": "a181",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a182": {
+            "id": "a182",
+            "type": "Card",
+            "props": {
+                "title": "Icefall backpack",
+                "description": "Icefall series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a183", "a184", "a185"]
+        },
+        "a183": {
+            "id": "a183",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a184": {
+            "id": "a184",
+            "type": "Text",
+            "props": {
+                "text": "$126",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a185": {
+            "id": "a185",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a186", "a187"]
+        },
+        "a186": {
+            "id": "a186",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a187": {
+            "id": "a187",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a188": {
+            "id": "a188",
+            "type": "Card",
+            "props": {
+                "title": "Juniper backpack",
+                "description": "Juniper series backpack for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a189", "a190", "a191"]
+        },
+        "a189": {
+            "id": "a189",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a190": {
+            "id": "a190",
+            "type": "Text",
+            "props": {
+                "text": "$133",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a191": {
+            "id": "a191",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a192", "a193"]
+        },
+        "a192": {
+            "id": "a192",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a193": {
+            "id": "a193",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a194": {
+            "id": "a194",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a195", "a196"]
+        },
+        "a195": {
+            "id": "a195",
+            "type": "Text",
+            "props": {
+                "text": "Footwear",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a196": {
+            "id": "a196",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a197",
+                "a203",
+                "a209",
+                "a215",
+                "a221",
+                "a227",
+                "a233",
+                "a239",
+                "a245",
+                "a251"
+            ]
+        },
+        "a197": {
+            "id": "a197",
+            "type": "Card",
+            "props": {
+                "title": "Alpine boot",
+                "description": "Alpine series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a198", "a199", "a200"]
+        },
+        "a198": {
+            "id": "a198",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a199": {
+            "id": "a199",
+            "type": "Text",
+            "props": {
+                "text": "$85",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a200": {
+            "id": "a200",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a201", "a202"]
+        },
+        "a201": {
+            "id": "a201",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a202": {
+            "id": "a202",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a203": {
+            "id": "a203",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp boot",
+                "description": "Basecamp series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a204", "a205", "a206"]
+        },
+        "a204": {
+            "id": "a204",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a205": {
+            "id": "a205",
+            "type": "Text",
+            "props": {
+                "text": "$92",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a206": {
+            "id": "a206",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a207", "a208"]
+        },
+        "a207": {
+            "id": "a207",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a208": {
+            "id": "a208",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a209": {
+            "id": "a209",
+            "type": "Card",
+            "props": {
+                "title": "Cascade boot",
+                "description": "Cascade series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a210", "a211", "a212"]
+        },
+        "a210": {
+            "id": "a210",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a211": {
+            "id": "a211",
+            "type": "Text",
+            "props": {
+                "text": "$99",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a212": {
+            "id": "a212",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a213", "a214"]
+        },
+        "a213": {
+            "id": "a213",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a214": {
+            "id": "a214",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a215": {
+            "id": "a215",
+            "type": "Card",
+            "props": {
+                "title": "Dune boot",
+                "description": "Dune series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a216", "a217", "a218"]
+        },
+        "a216": {
+            "id": "a216",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a217": {
+            "id": "a217",
+            "type": "Text",
+            "props": {
+                "text": "$106",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a218": {
+            "id": "a218",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a219", "a220"]
+        },
+        "a219": {
+            "id": "a219",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a220": {
+            "id": "a220",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a221": {
+            "id": "a221",
+            "type": "Card",
+            "props": {
+                "title": "Everest boot",
+                "description": "Everest series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a222", "a223", "a224"]
+        },
+        "a222": {
+            "id": "a222",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a223": {
+            "id": "a223",
+            "type": "Text",
+            "props": {
+                "text": "$113",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a224": {
+            "id": "a224",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a225", "a226"]
+        },
+        "a225": {
+            "id": "a225",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a226": {
+            "id": "a226",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a227": {
+            "id": "a227",
+            "type": "Card",
+            "props": {
+                "title": "Fjord boot",
+                "description": "Fjord series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a228", "a229", "a230"]
+        },
+        "a228": {
+            "id": "a228",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a229": {
+            "id": "a229",
+            "type": "Text",
+            "props": {
+                "text": "$120",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a230": {
+            "id": "a230",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a231", "a232"]
+        },
+        "a231": {
+            "id": "a231",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a232": {
+            "id": "a232",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a233": {
+            "id": "a233",
+            "type": "Card",
+            "props": {
+                "title": "Glacier boot",
+                "description": "Glacier series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a234", "a235", "a236"]
+        },
+        "a234": {
+            "id": "a234",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a235": {
+            "id": "a235",
+            "type": "Text",
+            "props": {
+                "text": "$127",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a236": {
+            "id": "a236",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a237", "a238"]
+        },
+        "a237": {
+            "id": "a237",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a238": {
+            "id": "a238",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a239": {
+            "id": "a239",
+            "type": "Card",
+            "props": {
+                "title": "Horizon boot",
+                "description": "Horizon series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a240", "a241", "a242"]
+        },
+        "a240": {
+            "id": "a240",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a241": {
+            "id": "a241",
+            "type": "Text",
+            "props": {
+                "text": "$134",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a242": {
+            "id": "a242",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a243", "a244"]
+        },
+        "a243": {
+            "id": "a243",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a244": {
+            "id": "a244",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a245": {
+            "id": "a245",
+            "type": "Card",
+            "props": {
+                "title": "Icefall boot",
+                "description": "Icefall series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a246", "a247", "a248"]
+        },
+        "a246": {
+            "id": "a246",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a247": {
+            "id": "a247",
+            "type": "Text",
+            "props": {
+                "text": "$141",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a248": {
+            "id": "a248",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a249", "a250"]
+        },
+        "a249": {
+            "id": "a249",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a250": {
+            "id": "a250",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a251": {
+            "id": "a251",
+            "type": "Card",
+            "props": {
+                "title": "Juniper boot",
+                "description": "Juniper series boot for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a252", "a253", "a254"]
+        },
+        "a252": {
+            "id": "a252",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a253": {
+            "id": "a253",
+            "type": "Text",
+            "props": {
+                "text": "$148",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a254": {
+            "id": "a254",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a255", "a256"]
+        },
+        "a255": {
+            "id": "a255",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a256": {
+            "id": "a256",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a257": {
+            "id": "a257",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a258", "a259"]
+        },
+        "a258": {
+            "id": "a258",
+            "type": "Text",
+            "props": {
+                "text": "Cooking",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a259": {
+            "id": "a259",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a260",
+                "a266",
+                "a272",
+                "a278",
+                "a284",
+                "a290",
+                "a296",
+                "a302",
+                "a308",
+                "a314"
+            ]
+        },
+        "a260": {
+            "id": "a260",
+            "type": "Card",
+            "props": {
+                "title": "Alpine stove",
+                "description": "Alpine series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a261", "a262", "a263"]
+        },
+        "a261": {
+            "id": "a261",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a262": {
+            "id": "a262",
+            "type": "Text",
+            "props": {
+                "text": "$100",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a263": {
+            "id": "a263",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a264", "a265"]
+        },
+        "a264": {
+            "id": "a264",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a265": {
+            "id": "a265",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a266": {
+            "id": "a266",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp stove",
+                "description": "Basecamp series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a267", "a268", "a269"]
+        },
+        "a267": {
+            "id": "a267",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a268": {
+            "id": "a268",
+            "type": "Text",
+            "props": {
+                "text": "$107",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a269": {
+            "id": "a269",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a270", "a271"]
+        },
+        "a270": {
+            "id": "a270",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a271": {
+            "id": "a271",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a272": {
+            "id": "a272",
+            "type": "Card",
+            "props": {
+                "title": "Cascade stove",
+                "description": "Cascade series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a273", "a274", "a275"]
+        },
+        "a273": {
+            "id": "a273",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a274": {
+            "id": "a274",
+            "type": "Text",
+            "props": {
+                "text": "$114",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a275": {
+            "id": "a275",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a276", "a277"]
+        },
+        "a276": {
+            "id": "a276",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a277": {
+            "id": "a277",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a278": {
+            "id": "a278",
+            "type": "Card",
+            "props": {
+                "title": "Dune stove",
+                "description": "Dune series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a279", "a280", "a281"]
+        },
+        "a279": {
+            "id": "a279",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a280": {
+            "id": "a280",
+            "type": "Text",
+            "props": {
+                "text": "$121",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a281": {
+            "id": "a281",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a282", "a283"]
+        },
+        "a282": {
+            "id": "a282",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a283": {
+            "id": "a283",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a284": {
+            "id": "a284",
+            "type": "Card",
+            "props": {
+                "title": "Everest stove",
+                "description": "Everest series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a285", "a286", "a287"]
+        },
+        "a285": {
+            "id": "a285",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a286": {
+            "id": "a286",
+            "type": "Text",
+            "props": {
+                "text": "$128",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a287": {
+            "id": "a287",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a288", "a289"]
+        },
+        "a288": {
+            "id": "a288",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a289": {
+            "id": "a289",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a290": {
+            "id": "a290",
+            "type": "Card",
+            "props": {
+                "title": "Fjord stove",
+                "description": "Fjord series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a291", "a292", "a293"]
+        },
+        "a291": {
+            "id": "a291",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a292": {
+            "id": "a292",
+            "type": "Text",
+            "props": {
+                "text": "$135",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a293": {
+            "id": "a293",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a294", "a295"]
+        },
+        "a294": {
+            "id": "a294",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a295": {
+            "id": "a295",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a296": {
+            "id": "a296",
+            "type": "Card",
+            "props": {
+                "title": "Glacier stove",
+                "description": "Glacier series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a297", "a298", "a299"]
+        },
+        "a297": {
+            "id": "a297",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a298": {
+            "id": "a298",
+            "type": "Text",
+            "props": {
+                "text": "$142",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a299": {
+            "id": "a299",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a300", "a301"]
+        },
+        "a300": {
+            "id": "a300",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a301": {
+            "id": "a301",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a302": {
+            "id": "a302",
+            "type": "Card",
+            "props": {
+                "title": "Horizon stove",
+                "description": "Horizon series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a303", "a304", "a305"]
+        },
+        "a303": {
+            "id": "a303",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a304": {
+            "id": "a304",
+            "type": "Text",
+            "props": {
+                "text": "$149",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a305": {
+            "id": "a305",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a306", "a307"]
+        },
+        "a306": {
+            "id": "a306",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a307": {
+            "id": "a307",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a308": {
+            "id": "a308",
+            "type": "Card",
+            "props": {
+                "title": "Icefall stove",
+                "description": "Icefall series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a309", "a310", "a311"]
+        },
+        "a309": {
+            "id": "a309",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a310": {
+            "id": "a310",
+            "type": "Text",
+            "props": {
+                "text": "$156",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a311": {
+            "id": "a311",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a312", "a313"]
+        },
+        "a312": {
+            "id": "a312",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a313": {
+            "id": "a313",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a314": {
+            "id": "a314",
+            "type": "Card",
+            "props": {
+                "title": "Juniper stove",
+                "description": "Juniper series stove for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a315", "a316", "a317"]
+        },
+        "a315": {
+            "id": "a315",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a316": {
+            "id": "a316",
+            "type": "Text",
+            "props": {
+                "text": "$163",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a317": {
+            "id": "a317",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a318", "a319"]
+        },
+        "a318": {
+            "id": "a318",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a319": {
+            "id": "a319",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a320": {
+            "id": "a320",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a321", "a322"]
+        },
+        "a321": {
+            "id": "a321",
+            "type": "Text",
+            "props": {
+                "text": "Lighting",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a322": {
+            "id": "a322",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a323",
+                "a329",
+                "a335",
+                "a341",
+                "a347",
+                "a353",
+                "a359",
+                "a365",
+                "a371",
+                "a377"
+            ]
+        },
+        "a323": {
+            "id": "a323",
+            "type": "Card",
+            "props": {
+                "title": "Alpine lantern",
+                "description": "Alpine series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a324", "a325", "a326"]
+        },
+        "a324": {
+            "id": "a324",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a325": {
+            "id": "a325",
+            "type": "Text",
+            "props": {
+                "text": "$115",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a326": {
+            "id": "a326",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a327", "a328"]
+        },
+        "a327": {
+            "id": "a327",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a328": {
+            "id": "a328",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a329": {
+            "id": "a329",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp lantern",
+                "description": "Basecamp series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a330", "a331", "a332"]
+        },
+        "a330": {
+            "id": "a330",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a331": {
+            "id": "a331",
+            "type": "Text",
+            "props": {
+                "text": "$122",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a332": {
+            "id": "a332",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a333", "a334"]
+        },
+        "a333": {
+            "id": "a333",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a334": {
+            "id": "a334",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a335": {
+            "id": "a335",
+            "type": "Card",
+            "props": {
+                "title": "Cascade lantern",
+                "description": "Cascade series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a336", "a337", "a338"]
+        },
+        "a336": {
+            "id": "a336",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a337": {
+            "id": "a337",
+            "type": "Text",
+            "props": {
+                "text": "$129",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a338": {
+            "id": "a338",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a339", "a340"]
+        },
+        "a339": {
+            "id": "a339",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a340": {
+            "id": "a340",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a341": {
+            "id": "a341",
+            "type": "Card",
+            "props": {
+                "title": "Dune lantern",
+                "description": "Dune series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a342", "a343", "a344"]
+        },
+        "a342": {
+            "id": "a342",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a343": {
+            "id": "a343",
+            "type": "Text",
+            "props": {
+                "text": "$136",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a344": {
+            "id": "a344",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a345", "a346"]
+        },
+        "a345": {
+            "id": "a345",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a346": {
+            "id": "a346",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a347": {
+            "id": "a347",
+            "type": "Card",
+            "props": {
+                "title": "Everest lantern",
+                "description": "Everest series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a348", "a349", "a350"]
+        },
+        "a348": {
+            "id": "a348",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a349": {
+            "id": "a349",
+            "type": "Text",
+            "props": {
+                "text": "$143",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a350": {
+            "id": "a350",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a351", "a352"]
+        },
+        "a351": {
+            "id": "a351",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a352": {
+            "id": "a352",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a353": {
+            "id": "a353",
+            "type": "Card",
+            "props": {
+                "title": "Fjord lantern",
+                "description": "Fjord series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a354", "a355", "a356"]
+        },
+        "a354": {
+            "id": "a354",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a355": {
+            "id": "a355",
+            "type": "Text",
+            "props": {
+                "text": "$150",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a356": {
+            "id": "a356",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a357", "a358"]
+        },
+        "a357": {
+            "id": "a357",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a358": {
+            "id": "a358",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a359": {
+            "id": "a359",
+            "type": "Card",
+            "props": {
+                "title": "Glacier lantern",
+                "description": "Glacier series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a360", "a361", "a362"]
+        },
+        "a360": {
+            "id": "a360",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a361": {
+            "id": "a361",
+            "type": "Text",
+            "props": {
+                "text": "$157",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a362": {
+            "id": "a362",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a363", "a364"]
+        },
+        "a363": {
+            "id": "a363",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a364": {
+            "id": "a364",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a365": {
+            "id": "a365",
+            "type": "Card",
+            "props": {
+                "title": "Horizon lantern",
+                "description": "Horizon series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a366", "a367", "a368"]
+        },
+        "a366": {
+            "id": "a366",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a367": {
+            "id": "a367",
+            "type": "Text",
+            "props": {
+                "text": "$164",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a368": {
+            "id": "a368",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a369", "a370"]
+        },
+        "a369": {
+            "id": "a369",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a370": {
+            "id": "a370",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a371": {
+            "id": "a371",
+            "type": "Card",
+            "props": {
+                "title": "Icefall lantern",
+                "description": "Icefall series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a372", "a373", "a374"]
+        },
+        "a372": {
+            "id": "a372",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a373": {
+            "id": "a373",
+            "type": "Text",
+            "props": {
+                "text": "$171",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a374": {
+            "id": "a374",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a375", "a376"]
+        },
+        "a375": {
+            "id": "a375",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a376": {
+            "id": "a376",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a377": {
+            "id": "a377",
+            "type": "Card",
+            "props": {
+                "title": "Juniper lantern",
+                "description": "Juniper series lantern for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a378", "a379", "a380"]
+        },
+        "a378": {
+            "id": "a378",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a379": {
+            "id": "a379",
+            "type": "Text",
+            "props": {
+                "text": "$178",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a380": {
+            "id": "a380",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a381", "a382"]
+        },
+        "a381": {
+            "id": "a381",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a382": {
+            "id": "a382",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a383": {
+            "id": "a383",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a384", "a385"]
+        },
+        "a384": {
+            "id": "a384",
+            "type": "Text",
+            "props": {
+                "text": "Clothing",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a385": {
+            "id": "a385",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a386",
+                "a392",
+                "a398",
+                "a404",
+                "a410",
+                "a416",
+                "a422",
+                "a428",
+                "a434",
+                "a440"
+            ]
+        },
+        "a386": {
+            "id": "a386",
+            "type": "Card",
+            "props": {
+                "title": "Alpine jacket",
+                "description": "Alpine series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a387", "a388", "a389"]
+        },
+        "a387": {
+            "id": "a387",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a388": {
+            "id": "a388",
+            "type": "Text",
+            "props": {
+                "text": "$130",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a389": {
+            "id": "a389",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a390", "a391"]
+        },
+        "a390": {
+            "id": "a390",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a391": {
+            "id": "a391",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a392": {
+            "id": "a392",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp jacket",
+                "description": "Basecamp series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a393", "a394", "a395"]
+        },
+        "a393": {
+            "id": "a393",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a394": {
+            "id": "a394",
+            "type": "Text",
+            "props": {
+                "text": "$137",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a395": {
+            "id": "a395",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a396", "a397"]
+        },
+        "a396": {
+            "id": "a396",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a397": {
+            "id": "a397",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a398": {
+            "id": "a398",
+            "type": "Card",
+            "props": {
+                "title": "Cascade jacket",
+                "description": "Cascade series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a399", "a400", "a401"]
+        },
+        "a399": {
+            "id": "a399",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a400": {
+            "id": "a400",
+            "type": "Text",
+            "props": {
+                "text": "$144",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a401": {
+            "id": "a401",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a402", "a403"]
+        },
+        "a402": {
+            "id": "a402",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a403": {
+            "id": "a403",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a404": {
+            "id": "a404",
+            "type": "Card",
+            "props": {
+                "title": "Dune jacket",
+                "description": "Dune series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a405", "a406", "a407"]
+        },
+        "a405": {
+            "id": "a405",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a406": {
+            "id": "a406",
+            "type": "Text",
+            "props": {
+                "text": "$151",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a407": {
+            "id": "a407",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a408", "a409"]
+        },
+        "a408": {
+            "id": "a408",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a409": {
+            "id": "a409",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a410": {
+            "id": "a410",
+            "type": "Card",
+            "props": {
+                "title": "Everest jacket",
+                "description": "Everest series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a411", "a412", "a413"]
+        },
+        "a411": {
+            "id": "a411",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a412": {
+            "id": "a412",
+            "type": "Text",
+            "props": {
+                "text": "$158",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a413": {
+            "id": "a413",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a414", "a415"]
+        },
+        "a414": {
+            "id": "a414",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a415": {
+            "id": "a415",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a416": {
+            "id": "a416",
+            "type": "Card",
+            "props": {
+                "title": "Fjord jacket",
+                "description": "Fjord series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a417", "a418", "a419"]
+        },
+        "a417": {
+            "id": "a417",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a418": {
+            "id": "a418",
+            "type": "Text",
+            "props": {
+                "text": "$165",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a419": {
+            "id": "a419",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a420", "a421"]
+        },
+        "a420": {
+            "id": "a420",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a421": {
+            "id": "a421",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a422": {
+            "id": "a422",
+            "type": "Card",
+            "props": {
+                "title": "Glacier jacket",
+                "description": "Glacier series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a423", "a424", "a425"]
+        },
+        "a423": {
+            "id": "a423",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a424": {
+            "id": "a424",
+            "type": "Text",
+            "props": {
+                "text": "$172",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a425": {
+            "id": "a425",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a426", "a427"]
+        },
+        "a426": {
+            "id": "a426",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a427": {
+            "id": "a427",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a428": {
+            "id": "a428",
+            "type": "Card",
+            "props": {
+                "title": "Horizon jacket",
+                "description": "Horizon series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a429", "a430", "a431"]
+        },
+        "a429": {
+            "id": "a429",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a430": {
+            "id": "a430",
+            "type": "Text",
+            "props": {
+                "text": "$179",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a431": {
+            "id": "a431",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a432", "a433"]
+        },
+        "a432": {
+            "id": "a432",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a433": {
+            "id": "a433",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a434": {
+            "id": "a434",
+            "type": "Card",
+            "props": {
+                "title": "Icefall jacket",
+                "description": "Icefall series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a435", "a436", "a437"]
+        },
+        "a435": {
+            "id": "a435",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a436": {
+            "id": "a436",
+            "type": "Text",
+            "props": {
+                "text": "$186",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a437": {
+            "id": "a437",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a438", "a439"]
+        },
+        "a438": {
+            "id": "a438",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a439": {
+            "id": "a439",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a440": {
+            "id": "a440",
+            "type": "Card",
+            "props": {
+                "title": "Juniper jacket",
+                "description": "Juniper series jacket for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a441", "a442", "a443"]
+        },
+        "a441": {
+            "id": "a441",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a442": {
+            "id": "a442",
+            "type": "Text",
+            "props": {
+                "text": "$193",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a443": {
+            "id": "a443",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a444", "a445"]
+        },
+        "a444": {
+            "id": "a444",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a445": {
+            "id": "a445",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a446": {
+            "id": "a446",
+            "type": "Stack",
+            "props": {
+                "direction": "column",
+                "gap": "md",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a447", "a448"]
+        },
+        "a447": {
+            "id": "a447",
+            "type": "Text",
+            "props": {
+                "text": "Navigation",
+                "as": "h2",
+                "variant": "title"
+            },
+            "children": []
+        },
+        "a448": {
+            "id": "a448",
+            "type": "Grid",
+            "props": {
+                "columns": "3",
+                "gap": "md"
+            },
+            "children": [
+                "a449",
+                "a455",
+                "a461",
+                "a467",
+                "a473",
+                "a479",
+                "a485",
+                "a491",
+                "a497",
+                "a503"
+            ]
+        },
+        "a449": {
+            "id": "a449",
+            "type": "Card",
+            "props": {
+                "title": "Alpine compass",
+                "description": "Alpine series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a450", "a451", "a452"]
+        },
+        "a450": {
+            "id": "a450",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a451": {
+            "id": "a451",
+            "type": "Text",
+            "props": {
+                "text": "$145",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a452": {
+            "id": "a452",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a453", "a454"]
+        },
+        "a453": {
+            "id": "a453",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a454": {
+            "id": "a454",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a455": {
+            "id": "a455",
+            "type": "Card",
+            "props": {
+                "title": "Basecamp compass",
+                "description": "Basecamp series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a456", "a457", "a458"]
+        },
+        "a456": {
+            "id": "a456",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a457": {
+            "id": "a457",
+            "type": "Text",
+            "props": {
+                "text": "$152",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a458": {
+            "id": "a458",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a459", "a460"]
+        },
+        "a459": {
+            "id": "a459",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a460": {
+            "id": "a460",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a461": {
+            "id": "a461",
+            "type": "Card",
+            "props": {
+                "title": "Cascade compass",
+                "description": "Cascade series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a462", "a463", "a464"]
+        },
+        "a462": {
+            "id": "a462",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a463": {
+            "id": "a463",
+            "type": "Text",
+            "props": {
+                "text": "$159",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a464": {
+            "id": "a464",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a465", "a466"]
+        },
+        "a465": {
+            "id": "a465",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a466": {
+            "id": "a466",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a467": {
+            "id": "a467",
+            "type": "Card",
+            "props": {
+                "title": "Dune compass",
+                "description": "Dune series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a468", "a469", "a470"]
+        },
+        "a468": {
+            "id": "a468",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a469": {
+            "id": "a469",
+            "type": "Text",
+            "props": {
+                "text": "$166",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a470": {
+            "id": "a470",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a471", "a472"]
+        },
+        "a471": {
+            "id": "a471",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a472": {
+            "id": "a472",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a473": {
+            "id": "a473",
+            "type": "Card",
+            "props": {
+                "title": "Everest compass",
+                "description": "Everest series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a474", "a475", "a476"]
+        },
+        "a474": {
+            "id": "a474",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a475": {
+            "id": "a475",
+            "type": "Text",
+            "props": {
+                "text": "$173",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a476": {
+            "id": "a476",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a477", "a478"]
+        },
+        "a477": {
+            "id": "a477",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a478": {
+            "id": "a478",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a479": {
+            "id": "a479",
+            "type": "Card",
+            "props": {
+                "title": "Fjord compass",
+                "description": "Fjord series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a480", "a481", "a482"]
+        },
+        "a480": {
+            "id": "a480",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a481": {
+            "id": "a481",
+            "type": "Text",
+            "props": {
+                "text": "$180",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a482": {
+            "id": "a482",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a483", "a484"]
+        },
+        "a483": {
+            "id": "a483",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a484": {
+            "id": "a484",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a485": {
+            "id": "a485",
+            "type": "Card",
+            "props": {
+                "title": "Glacier compass",
+                "description": "Glacier series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a486", "a487", "a488"]
+        },
+        "a486": {
+            "id": "a486",
+            "type": "Badge",
+            "props": {
+                "label": "Low stock",
+                "variant": "warn"
+            },
+            "children": []
+        },
+        "a487": {
+            "id": "a487",
+            "type": "Text",
+            "props": {
+                "text": "$187",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a488": {
+            "id": "a488",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a489", "a490"]
+        },
+        "a489": {
+            "id": "a489",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a490": {
+            "id": "a490",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a491": {
+            "id": "a491",
+            "type": "Card",
+            "props": {
+                "title": "Horizon compass",
+                "description": "Horizon series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a492", "a493", "a494"]
+        },
+        "a492": {
+            "id": "a492",
+            "type": "Badge",
+            "props": {
+                "label": "Sold out",
+                "variant": "danger"
+            },
+            "children": []
+        },
+        "a493": {
+            "id": "a493",
+            "type": "Text",
+            "props": {
+                "text": "$194",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a494": {
+            "id": "a494",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a495", "a496"]
+        },
+        "a495": {
+            "id": "a495",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a496": {
+            "id": "a496",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a497": {
+            "id": "a497",
+            "type": "Card",
+            "props": {
+                "title": "Icefall compass",
+                "description": "Icefall series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a498", "a499", "a500"]
+        },
+        "a498": {
+            "id": "a498",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a499": {
+            "id": "a499",
+            "type": "Text",
+            "props": {
+                "text": "$201",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a500": {
+            "id": "a500",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a501", "a502"]
+        },
+        "a501": {
+            "id": "a501",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a502": {
+            "id": "a502",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a503": {
+            "id": "a503",
+            "type": "Card",
+            "props": {
+                "title": "Juniper compass",
+                "description": "Juniper series compass for all seasons.",
+                "variant": "raised"
+            },
+            "children": ["a504", "a505", "a506"]
+        },
+        "a504": {
+            "id": "a504",
+            "type": "Badge",
+            "props": {
+                "label": "In stock",
+                "variant": "success"
+            },
+            "children": []
+        },
+        "a505": {
+            "id": "a505",
+            "type": "Text",
+            "props": {
+                "text": "$208",
+                "variant": "subtitle",
+                "as": "p"
+            },
+            "children": []
+        },
+        "a506": {
+            "id": "a506",
+            "type": "Stack",
+            "props": {
+                "direction": "row",
+                "gap": "sm",
+                "align": "stretch",
+                "justify": "start"
+            },
+            "children": ["a507", "a508"]
+        },
+        "a507": {
+            "id": "a507",
+            "type": "Button",
+            "props": {
+                "label": "Add to cart",
+                "disabled": false,
+                "variant": "primary",
+                "size": "md"
+            },
+            "children": []
+        },
+        "a508": {
+            "id": "a508",
+            "type": "Button",
+            "props": {
+                "label": "Details",
+                "variant": "outline",
+                "disabled": false,
+                "size": "md"
+            },
+            "children": []
+        },
+        "a509": {
+            "id": "a509",
+            "type": "Separator",
+            "props": {
+                "orientation": "horizontal",
+                "decorative": false
+            },
+            "children": []
+        },
+        "a510": {
+            "id": "a510",
+            "type": "Text",
+            "props": {
+                "text": "Summit Gear. Free returns within 30 days.",
+                "variant": "small",
+                "as": "p"
+            },
+            "children": []
+        }
+    },
+    "lastId": 1
+}

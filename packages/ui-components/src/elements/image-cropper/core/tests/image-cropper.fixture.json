@@ -1,0 +1,47 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "src": {
+                "type": "string",
+                "format": "uri-reference"
+            },
+            "alt": {
+                "type": "string"
+            },
+            "name": {
+                "type": "string"
+            },
+            "aspect": {
+                "type": "number",
+                "minimum": 0.1
+            },
+            "shape": {
+                "type": "string",
+                "enum": ["rectangle", "round"],
+                "default": "rectangle"
+            },
+            "defaultZoom": {
+                "type": "number",
+                "minimum": 1,
+                "default": 1
+            },
+            "maxZoom": {
+                "type": "number",
+                "minimum": 1,
+                "default": 3
+            },
+            "defaultRotation": {
+                "type": "number",
+                "default": 0
+            },
+            "grid": {
+                "type": "boolean",
+                "default": true
+            }
+        },
+        "required": ["src", "alt"],
+        "additionalProperties": false
+    }
+}

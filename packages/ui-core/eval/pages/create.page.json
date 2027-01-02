@@ -1,0 +1,14 @@
+{
+    "root": "n1",
+    "nodes": {
+        "n1": {
+            "id": "n1",
+            "type": "Container",
+            "props": {
+                "size": "desktop"
+            },
+            "children": []
+        }
+    },
+    "lastId": 1
+}

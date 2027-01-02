@@ -1,0 +1,20 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "columns": {
+                "type": "string",
+                "enum": ["1", "2", "3", "4"],
+                "default": "3"
+            },
+            "gap": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            }
+        },
+        "required": [],
+        "additionalProperties": false
+    }
+}

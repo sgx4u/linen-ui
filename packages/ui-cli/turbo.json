@@ -1,0 +1,16 @@
+{
+    "extends": ["//"],
+    "tags": ["layer:cli"],
+    "tasks": {
+        "test": {
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/packages/ui-components/src/**",
+                "$TURBO_ROOT$/apps/ui-docs/src/app/docs/elements/_data/**"
+            ]
+        },
+        "check:package": {
+            "dependsOn": ["linen-ui#check:package"]
+        }
+    }
+}

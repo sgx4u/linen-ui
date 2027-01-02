@@ -1,0 +1,47 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "label": {
+                "type": "string"
+            },
+            "name": {
+                "type": "string"
+            },
+            "defaultValue": {
+                "type": "number",
+                "minimum": 0,
+                "default": 0
+            },
+            "max": {
+                "type": "integer",
+                "minimum": 1,
+                "default": 5
+            },
+            "half": {
+                "type": "boolean",
+                "default": false
+            },
+            "readOnly": {
+                "type": "boolean",
+                "default": false
+            },
+            "required": {
+                "type": "boolean",
+                "default": false
+            },
+            "disabled": {
+                "type": "boolean",
+                "default": false
+            },
+            "size": {
+                "type": "string",
+                "enum": ["xs", "sm", "md", "lg", "xl"],
+                "default": "md"
+            }
+        },
+        "required": ["label"],
+        "additionalProperties": false
+    }
+}

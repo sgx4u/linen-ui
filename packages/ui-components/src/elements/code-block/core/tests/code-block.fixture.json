@@ -1,0 +1,46 @@
+{
+    "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+            "code": { "type": "string" },
+            "language": { "type": "string", "default": "tsx" },
+            "label": { "type": "string", "default": "Code" },
+            "controls": { "type": "boolean", "default": true },
+            "lineNumbers": { "type": "boolean", "default": false },
+            "markedLines": { "type": "string" },
+            "theme": {
+                "type": "string",
+                "enum": [
+                    "light",
+                    "paper",
+                    "rose",
+                    "frost",
+                    "sage",
+                    "dark",
+                    "midnight",
+                    "forest",
+                    "sunset",
+                    "contrast"
+                ]
+            },
+            "darkTheme": {
+                "type": "string",
+                "enum": [
+                    "light",
+                    "paper",
+                    "rose",
+                    "frost",
+                    "sage",
+                    "dark",
+                    "midnight",
+                    "forest",
+                    "sunset",
+                    "contrast"
+                ]
+            }
+        },
+        "required": ["code"],
+        "additionalProperties": false
+    }
+}
