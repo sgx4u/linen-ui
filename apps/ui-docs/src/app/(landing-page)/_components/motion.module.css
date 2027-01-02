@@ -1,0 +1,109 @@
+/* The small movements of the cards. Each starts from how the card looks at rest,
+   so one that stands still looks right. They use `transform`, and not `scale`,
+   `rotate` or `translate`: with those the browser draws an icon again in every
+   frame. */
+
+.zoom {
+    animation: zoom 14s ease-in-out infinite alternate;
+}
+
+.float {
+    animation: float 3s ease-in-out infinite alternate;
+}
+
+.sway {
+    animation: sway 4s ease-in-out infinite;
+}
+
+.turn {
+    animation: turn 6s ease-in-out infinite;
+}
+
+.beat {
+    animation: beat 3s ease-in-out infinite;
+}
+
+.nudge {
+    animation: nudge 1.6s ease-in-out infinite alternate;
+}
+
+.blink {
+    animation: blink 1.1s steps(2, jump-none) infinite;
+}
+
+.bar {
+    transform-origin: center;
+    animation: bar 1.1s ease-in-out infinite alternate;
+}
+
+/* The loaders of the library too. */
+[data-still] :global(.animate-spin),
+[data-still] :is(.zoom, .float, .sway, .turn, .beat, .nudge, .blink, .bar) {
+    animation-play-state: paused;
+}
+
+@keyframes zoom {
+    to {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes float {
+    to {
+        transform: translate(0, -4px);
+    }
+}
+
+@keyframes sway {
+    0%,
+    60%,
+    100% {
+        transform: rotate(0deg);
+    }
+    70%,
+    90% {
+        transform: rotate(14deg);
+    }
+    80% {
+        transform: rotate(-14deg);
+    }
+}
+
+@keyframes turn {
+    0%,
+    60% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(180deg);
+    }
+}
+
+@keyframes beat {
+    0%,
+    70%,
+    100% {
+        transform: scale(1);
+    }
+    85% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes nudge {
+    to {
+        transform: translate(4px, 0);
+    }
+}
+
+@keyframes blink {
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes bar {
+    to {
+        transform: scaleY(0.35);
+    }
+}

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import test from "node:test";
 import {
@@ -8,7 +8,7 @@ import {
     writeRegistry,
 } from "../scripts/build-registry.mjs";
 import { runCli } from "./cli.mjs";
-import { componentDocs, namedTypes } from "./library.mjs";
+import { componentDocs, namedTypes, pageOf } from "./library.mjs";
 import { createAnswer } from "./mcp.mjs";
 import {
     appWithRegistry,
@@ -529,6 +529,26 @@ test("search and docs stop for a linen.config.json that is not valid", async () 
             },
         );
     }
+});
+
+test("the page of each Component is one the website has", () => {
+    const pages = path.join(
+        import.meta.dirname,
+        "../../../apps/ui-docs/src/app/docs/elements/_data",
+    );
+    const components = path.join(
+        import.meta.dirname,
+        "../../ui-components/src",
+    );
+    const missing = ["elements", "modules"]
+        .flatMap((folder) => readdirSync(path.join(components, folder)))
+        .filter((name) => {
+            const page = pageOf[name] ?? name.replace(/-module$/, "");
+
+            return !existsSync(path.join(pages, page));
+        });
+
+    assert.deepEqual(missing, []);
 });
 
 test("each example word of a tool or a message finds something in the library", async () => {

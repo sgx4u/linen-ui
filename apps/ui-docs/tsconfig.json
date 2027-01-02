@@ -1,0 +1,28 @@
+{
+    "extends": "@repo/tsconfig/react.json",
+    "compilerOptions": {
+        "allowJs": true,
+        // The toolkit is read as built. The shared config reads its sources.
+        "customConditions": [],
+        "incremental": true,
+        "lib": ["es2022", "dom", "dom.iterable", "esnext"],
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "noEmit": true,
+        // The types Next.js writes have names they do not use.
+        "noUnusedLocals": false,
+        "paths": { "@/*": ["./src/*"] },
+        "plugins": [{ "name": "next" }],
+        "types": ["node"]
+    },
+    "include": [
+        "next-env.d.ts",
+        "src/**/*.ts",
+        "src/**/*.tsx",
+        "previews/**/*.tsx",
+        "scripts/**/*.mjs",
+        ".next/types/**/*.ts",
+        ".next/dev/types/**/*.ts"
+    ],
+    "exclude": ["node_modules"]
+}
