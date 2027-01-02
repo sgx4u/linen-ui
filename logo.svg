@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="142" viewBox="-1 -1 606 142">
+    <g transform="translate(-7.241 -7.241) scale(2.414)">
+        <g fill="#141414">
+            <rect x="15.5" y="3" width="13" height="30.5" rx="4"/>
+            <rect x="15.5" y="50.5" width="13" height="10.5" rx="4"/>
+            <rect x="35.5" y="3" width="13" height="10.5" rx="4"/>
+            <rect x="35.5" y="30.5" width="13" height="30.5" rx="4"/>
+        </g>
+        <g fill="#525252">
+            <rect x="3" y="15.5" width="10.5" height="13" rx="4"/>
+            <rect x="30.5" y="15.5" width="30.5" height="13" rx="4"/>
+            <rect x="3" y="35.5" width="30.5" height="13" rx="4"/>
+            <rect x="50.5" y="35.5" width="10.5" height="13" rx="4"/>
+        </g>
+    </g>
+    <g transform="translate(180 20)">
+        <path fill="none" stroke="#141414" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M8 8 V81 A11 11 0 0 0 19 92 h1M46 37 V92 M46 8 h.01M72 37 V92 M72 64.5 A27.5 27.5 0 0 1 127 64.5 V92M161.055 45.055 A27.5 27.5 0 0 1 208 64.5 H153 A27.5 27.5 0 0 0 199.945 83.945M234 37 V92 M234 64.5 A27.5 27.5 0 0 1 289 64.5 V92M390 92 V37 M390 64.5 A27.5 27.5 0 0 1 335 64.5 V37M416 37 V92 M416 8 h.01"/>
+    </g>
+</svg>

@@ -1,0 +1,12 @@
+# Local commits stay formatted and conventional.
+# The release workflow sets LEFTHOOK=0 so generated version commits are not rewritten.
+pre-commit:
+    commands:
+        lint-staged:
+            # Windows refuses a longer command, such as one for hundreds of new files.
+            run: pnpm exec lint-staged --max-arg-length 4000
+
+commit-msg:
+    commands:
+        commitlint:
+            run: pnpm exec commitlint --edit {1}

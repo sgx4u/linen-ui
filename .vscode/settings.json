@@ -1,0 +1,22 @@
+{
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+    "eslint.workingDirectories": [{ "mode": "auto" }],
+    "files.eol": "\n",
+    "tailwindCSS.experimental.configFile": {
+        "apps/ui-docs/src/app/globals.css": [
+            "packages/ui-components/src/**",
+            "apps/ui-docs/**"
+        ],
+        "packages/ui-core/styles/globals.css": "packages/ui-core/styles/**"
+    },
+    "tailwindCSS.experimental.classRegex": [
+        [
+            "const\\s+\\w*[cC]lasses\\b\\s*(?::[^=]*)?=\\s*([\\[{\"][\\s\\S]*?);\\r?\\n",
+            "(?<=^|[\\[,:?(]\\s*)(?<!when:[^}]*|skipBaseClasses:[^\\]]*)\"([^\"]*)\"(?!:)"
+        ]
+    ]
+}

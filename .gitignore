@@ -1,0 +1,53 @@
+# A pattern with a plain word, such as `dist`, is tied to the root and to the
+# workspace folders, so a source folder of that name is never left out.
+
+# Build
+.vitest
+*.tgz
+/build
+/*/*/build
+/dist
+/*/*/dist
+
+# Dependencies
+node_modules
+
+# ENV
+.env
+.env.*
+
+# Lock files
+bun.lock
+bun.lockb
+package-lock.json
+yarn.lock
+# The command reads these to tell which package manager an app uses
+!packages/ui-cli/fixtures/**/package-lock.json
+!packages/ui-cli/fixtures/**/yarn.lock
+
+# Miscellaneous
+.DS_Store
+
+# Next.js
+.next
+/apps/*/out
+
+# Temporary
+/temp
+
+# Testing
+/coverage
+/*/*/coverage
+
+# TurboRepo
+.turbo
+
+# Typescript
+next-env.d.ts
+*.tsbuildinfo
+
+# The registry a release publishes, built from the sources
+/registry
+
+# Vercel
+.vercel

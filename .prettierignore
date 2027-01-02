@@ -1,0 +1,19 @@
+# Build
+.turbo
+coverage
+dist
+.next
+next-env.d.ts
+apps/ui-docs/src/components/ui
+apps/ui-docs/src/generated
+*.tgz
+
+# Dependencies
+node_modules
+
+# Lock files
+bun.lock
+bun.lockb
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

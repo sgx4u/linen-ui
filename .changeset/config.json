@@ -1,0 +1,21 @@
+{
+    "$schema": "https://unpkg.com/@changesets/config@4.1.0/schema.json",
+    "changelog": "@changesets/cli/changelog",
+    "access": "public",
+    "baseBranch": "develop",
+    "updateInternalDependencies": "minor",
+    "ignore": [
+        "@linen-ui/core",
+        "@linen-ui/components",
+        "@linen-ui/react",
+        "@linen-ui/cli"
+    ],
+    "snapshot": {
+        "useCalculatedVersion": true,
+        "prereleaseTemplate": "{tag}-{timestamp}"
+    },
+    "privatePackages": {
+        "version": false,
+        "tag": false
+    }
+}

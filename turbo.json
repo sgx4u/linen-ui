@@ -1,0 +1,46 @@
+{
+    "$schema": "https://turborepo.dev/schema.json",
+    "ui": "stream",
+    "remoteCache": {
+        "signature": true
+    },
+    "globalPassThroughEnv": ["CI"],
+    "tasks": {
+        "build": {
+            "dependsOn": ["^build"],
+            "outputs": ["dist/**"]
+        },
+        "typecheck": {
+            "dependsOn": ["^build"]
+        },
+        "test": {
+            "dependsOn": ["^build"]
+        },
+        "transit": {},
+        "lint": {
+            "dependsOn": ["@repo/eslint-config#transit"]
+        },
+        "dev": {
+            "dependsOn": ["^build"],
+            "cache": false,
+            "persistent": true
+        },
+        "check:package": {
+            "dependsOn": ["build"]
+        }
+    },
+    "boundaries": {
+        "tags": {
+            "layout:config": {
+                "dependencies": {
+                    "deny": ["layer:core", "layer:components", "layer:react"]
+                }
+            },
+            "layer:core": {
+                "dependencies": {
+                    "deny": ["layer:components", "layer:react"]
+                }
+            }
+        }
+    }
+}

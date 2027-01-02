@@ -1,0 +1,58 @@
+/**
+ * Installs Lefthook from the package `prepare` script.
+ *
+ * `pnpm install` runs this file. A successful Lefthook install exits 0.
+ * A folder that is not a git repository, such as an unpacked source archive,
+ * has no hooks to install, so the script exits 0 there.
+ *
+ * Lefthook's install fails when `core.hooksPath` is already set. So when
+ * Lefthook fails and `core.hooksPath` is set, this script exits 0 whatever
+ * the cause, and install succeeds for a checkout that already chose its
+ * hook directory. When Lefthook fails and `core.hooksPath` is not set, the
+ * script exits with Lefthook's status.
+ */
+
+import { spawnSync } from "node:child_process";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+if (spawnSync("git", ["rev-parse", "--git-dir"]).status !== 0) {
+    console.log("This folder is not a git repository, so no hooks were set.");
+    process.exit(0);
+}
+
+const repositoryRoot = path.resolve(
+    path.dirname(fileURLToPath(import.meta.url)),
+    "..",
+);
+
+// The repository's own Lefthook is run by path, so the result does not depend
+// on what `PATH` holds. Windows runs the `.cmd` shim, and spawn needs a shell
+// to launch it; the path is quoted because the shell splits a checkout path
+// with a space in it.
+const lefthookPath = path.join(
+    repositoryRoot,
+    "node_modules",
+    ".bin",
+    "lefthook",
+);
+const lefthookExecutable =
+    process.platform === "win32" ? `"${lefthookPath}.cmd"` : lefthookPath;
+
+const lefthook = spawnSync(lefthookExecutable, ["install"], {
+    stdio: "inherit",
+    shell: process.platform === "win32",
+});
+if (lefthook.status === 0) {
+    process.exit(0);
+}
+
+const hooksPath = spawnSync("git", ["config", "--get", "core.hooksPath"], {
+    encoding: "utf8",
+});
+if ((hooksPath.stdout ?? "").trim().length > 0) {
+    console.log("core.hooksPath is already set, so lefthook did not replace it. Commit hooks stay with the existing hook path.");
+    process.exit(0);
+}
+
+process.exit(lefthook.status ?? 1);

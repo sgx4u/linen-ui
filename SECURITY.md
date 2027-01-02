@@ -1,0 +1,26 @@
+# Security policy
+
+## Supported lines
+
+- **Beta** (npm dist-tag `beta`, branch `beta`): snapshot releases of the experimental branch. It can run ahead of `develop`.
+- **Latest** (npm dist-tag `latest`, branch `production`): features, fixes, and security fixes promoted from `develop`.
+- **An older major** (npm dist-tag `latest-v<major>`, such as `latest-v1`, branch `release/v<major>`): patch and minor bug fixes and security fixes.
+
+`develop` is the stable integration branch. Promoting it to `production` is what ships `latest`.
+
+Older majors are deprecated on npm.
+
+## Releasing a fix
+
+1. Land the fix on `develop` through a pull request.
+2. Merge `develop` into `beta` with a merge commit so the `beta` dist-tag publishes the fix. Do this before step 3: `beta` publishes only while a changeset is pending, and the stable release consumes it. Commands are in [Keeping beta in sync](./README.md#keeping-beta-in-sync).
+3. Promote `develop` to `production` so `latest` publishes it.
+4. Cherry-pick a patch or minor fix onto the `release/**` branch of each supported older major. The branch of the newest major follows `production` and takes no pull request.
+
+A breaking security fix ships on `develop` and `production`. The `release/**` branch of an older major takes patch and minor fixes.
+
+## Reporting a vulnerability
+
+Report a vulnerability through GitHub's private vulnerability reporting: [Security tab > Report a vulnerability](https://github.com/sgx4u/linen-ui/security/advisories/new). Keep exploit details off public channels.
+
+Prepare the fix from the advisory's private fork and release it to every supported line. You will get credit in the advisory if you want it.

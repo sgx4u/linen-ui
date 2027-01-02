@@ -1,0 +1,119 @@
+# Everything is in alphabetical order, the settings and the entries of each.
+# pnpm reads only auth and registry settings from .npmrc, so install behavior
+# lives here.
+
+# pnpm runs dependency lifecycle scripts only when allowBuilds says so.
+# lefthook installs its hook binary.
+allowBuilds:
+    lefthook: true
+
+autoInstallPeers: true
+
+# Every third-party version lives here. Packages opt in with "catalog:".
+# pnpm rewrites catalog: to a real range when a package is packed or published.
+catalog:
+    "@arethetypeswrong/cli": ^0.18.6
+    "@babel/core": 8.1.8
+    # For the React Compiler, which cannot read the syntax tree of Babel 8.
+    "@babel/core-7": npm:@babel/core@7.29.17
+    "@babel/eslint-parser": 8.1.8
+    "@changesets/cli": ^3.2.0
+    "@commitlint/cli": ^21.3.0
+    "@commitlint/config-conventional": ^21.3.0
+    "@eslint/js": 10.0.1
+    "@next/eslint-plugin-next": 16.5.3
+    "@next/third-parties": 16.5.3
+    "@sgx4u/array": ^1.1.1
+    "@sgx4u/code": ^1.3.0
+    "@sgx4u/color": ^1.1.1
+    "@sgx4u/date-time": ^1.1.1
+    "@sgx4u/file": ^1.1.1
+    "@sgx4u/http": ^1.1.1
+    "@sgx4u/json": ^1.1.1
+    "@sgx4u/locale": ^1.1.1
+    "@sgx4u/number": ^1.1.1
+    "@sgx4u/object": ^1.1.1
+    "@sgx4u/qr-code": ^1.1.1
+    "@sgx4u/security": ^1.1.1
+    "@sgx4u/string": ^1.1.1
+    "@sgx4u/validate": ^1.1.1
+    "@size-limit/preset-small-lib": ^14.3.0
+    "@tailwindcss/turbopack": ^4.3.5
+    "@tanstack/react-form": ^1.33.6
+    "@types/node": 26.6.12
+    "@types/react": 19.3.4
+    "@types/react-dom": 19.3.0
+    "@vitest/browser-playwright": ^5.1.2
+    "@vitest/coverage-v8": ^5.1.2
+    babel-plugin-react-compiler: 1.0.0
+    eslint: 10.17.0
+    eslint-config-prettier: 10.2.0
+    eslint-plugin-react-hooks: 7.1.1
+    eslint-plugin-turbo: 2.11.15
+    globals: 17.15.0
+    lefthook: ^2.3.3
+    lint-staged: ^17.7.0
+    lucide-react: 1.93.0
+    next: 16.5.3
+    pkg-pr-new: ^0.0.95
+    playwright: ^1.66.0
+    prettier: 3.10.3
+    prettier-plugin-tailwindcss: 0.8.1
+    publint: ^0.3.25
+    react: ^19.3.1
+    react-dom: ^19.3.1
+    server-only: ^0.0.1
+    sherif: ^1.13.0
+    size-limit: ^14.3.0
+    tailwindcss: ^4.3.5
+    tsdown: ^0.23.10
+    turbo: ^2.11.15
+    typescript: 7.0.2
+    vitest: ^5.1.2
+    zustand: ^5.1.1
+
+# Rejects a Node version outside the root engines range.
+engineStrict: true
+
+linkWorkspacePackages: true
+
+minimumReleaseAgeExclude:
+    - "@sgx4u/array@1.1.1"
+    - "@sgx4u/async@1.1.1"
+    - "@sgx4u/code@1.3.0"
+    - "@sgx4u/color@1.1.1"
+    - "@sgx4u/date-time@1.1.1"
+    - "@sgx4u/error@1.1.1"
+    - "@sgx4u/file@1.1.1"
+    - "@sgx4u/http@1.1.1"
+    - "@sgx4u/json@1.1.1"
+    - "@sgx4u/locale@1.1.1"
+    - "@sgx4u/number@1.1.1"
+    - "@sgx4u/object@1.1.1"
+    - "@sgx4u/qr-code@1.1.1"
+    - "@sgx4u/security@1.1.1"
+    - "@sgx4u/state@1.1.1"
+    - "@sgx4u/string@1.1.1"
+    - "@sgx4u/types@1.1.1"
+    - "@sgx4u/validate@1.1.1"
+
+# Security floors for transitive dependencies that Dependabot flagged.
+# cross-spawn below 7.1.1 allows command and argument injection on Windows;
+# zod below 4.6.6 can exhaust memory on oversized constrained collections.
+# The caret keeps each on its current major. Remove an entry once every
+# package that pulls it in requires a fixed version on its own.
+overrides:
+    cross-spawn: ^7.1.1
+    zod: ^4.6.6
+
+# Websites live at apps/<name>. Tooling presets live at config/<name>.
+# Libraries live at packages/<name>.
+# Every folder each glob matches is a package.
+packages:
+    - "apps/*"
+    - "config/*"
+    - "packages/*"
+
+preferWorkspacePackages: true
+
+strictPeerDependencies: true

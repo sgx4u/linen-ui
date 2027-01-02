@@ -1,0 +1,13 @@
+{
+    "extends": ["//"],
+    "tags": ["layout:config"],
+    "tasks": {
+        "test": {
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/.editorconfig",
+                "$TURBO_ROOT$/packages/ui-core/styles/**"
+            ]
+        }
+    }
+}
