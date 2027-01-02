@@ -437,7 +437,10 @@ test("every Part takes className, native props, handlers and the caller's ref", 
     await userEvent.click(item("StayS"));
     expect(onClick).toHaveBeenCalledTimes(1);
     expect(onSelect).not.toHaveBeenCalled();
-    await userEvent.click(item("More"));
+    // Without the pointer, because resting on it opens the menu inside too.
+    act(() => {
+        (item("More").element() as HTMLElement).click();
+    });
     expect(item("More").element().className).toContain("sub");
     expect(menus()).toHaveLength(1);
     await userEvent.keyboard("{ArrowDown}");
