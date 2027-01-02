@@ -1,0 +1,25 @@
+{
+    "extends": ["//"],
+    "tags": ["layer:app"],
+    "tasks": {
+        "build": {
+            "env": ["NEXT_PUBLIC_BASE_URL", "NEXT_PUBLIC_ENV"],
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                ".env*",
+                "$TURBO_ROOT$/packages/ui-components/src/**",
+                "$TURBO_ROOT$/packages/ui-cli/scripts/**",
+                "$TURBO_ROOT$/packages/ui-cli/src/**"
+            ],
+            "outputs": [".next/**", "!.next/cache/**", "!.next/dev/**"]
+        },
+        "typecheck": {
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/packages/ui-components/src/**",
+                "$TURBO_ROOT$/packages/ui-cli/scripts/**",
+                "$TURBO_ROOT$/packages/ui-cli/src/**"
+            ]
+        }
+    }
+}

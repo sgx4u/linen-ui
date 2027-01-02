@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Preview scenes</title>
+        <link rel="stylesheet" href="/previews.css" />
+        <script>
+            document.documentElement.classList.toggle(
+                "dark",
+                new URLSearchParams(location.search).get("theme") === "dark",
+            );
+        </script>
+        <style>
+            @font-face {
+                font-family: "Inter";
+                font-weight: 400 700;
+                src: url("/fonts/Inter.woff2");
+            }
+            @font-face {
+                font-family: "Fira Code";
+                font-weight: 300 700;
+                src: url("/fonts/FiraCode.woff2");
+            }
+            :root {
+                --font-inter: "Inter";
+                --font-fira-code: "Fira Code";
+            }
+            html,
+            body {
+                margin: 0;
+                overflow: hidden;
+                background: transparent;
+            }
+        </style>
+    </head>
+    <body class="antialiased">
+        <div id="root"></div>
+        <script type="module" src="/main.tsx"></script>
+    </body>
+</html>
